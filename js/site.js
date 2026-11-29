@@ -321,7 +321,7 @@
       '<div class="fg"><label>What would you like to automate?</label><div class="chip-group" role="group" aria-label="Workflows"></div></div>' +
       '<div class="fg"><label for="m-msg">Anything else? <span class="optional">(optional)</span></label><textarea id="m-msg" name="message" rows="2" placeholder="Team, systems or current bottleneck"></textarea></div>' +
       '<button type="submit" class="btn btn-primary">Request discovery call</button>' +
-      '<div class="demo-assure"><span>Reply within 1 business day</span><span>No obligation</span><span>Your data stays private</span></div>' +
+      '<div class="demo-assure"><span>Reply within 1 business day</span><span>No obligation</span><span><a href="' + link(root + 'privacy-policy/') + '">Your data stays private</a></span></div>' +
       '</form></div>';
     document.body.appendChild(modal);
     modal.querySelector('.demo-close').addEventListener('click', function () { modal.close(); });
