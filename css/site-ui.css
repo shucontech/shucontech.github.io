@@ -491,3 +491,8 @@
 
 .resource-grid--compact .resource-card { min-height: 0; padding-bottom: 22px; transition: border-color .2s, box-shadow .2s, transform .2s; }
 .resource-grid--compact .resource-card:hover { border-color: #c9c1ff; box-shadow: 0 18px 40px rgba(16, 24, 45, .1); transform: translateY(-3px); }
+.demo-assure a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.demo-assure a:hover { color: var(--ink-2, #0b1a3a); }
+.footer .footer-bottom p { max-width: none; }
+.footer-bottom p a { white-space: nowrap; }
+.footer-bottom a:hover { color: #fff; }
