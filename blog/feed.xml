@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Fri, 27 Nov 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>ABC VED Analysis in Hospital Inventory: Method and Example</title>
+			<link>https://shuconmedai.com/blog/abc-ved-analysis-hospital-inventory.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/abc-ved-analysis-hospital-inventory.html</guid>
+			<pubDate>Mon, 30 Nov 2026 06:00:00 +0530</pubDate>
+			<category>Pharmacy &amp; inventory</category>
+			<description>ABC VED analysis ranks hospital inventory by consumption value and clinical criticality. See the matrix, a worked INR example and how often to review.</description>
+		</item>
 		<item>
 			<title>Hospital Discharge Process: How to Reduce Discharge TAT</title>
 			<link>https://shuconmedai.com/blog/discharge-process-tat.html</link>
