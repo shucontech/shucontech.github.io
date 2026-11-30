@@ -32,6 +32,7 @@
 - [Bed turnover rate calculator](https://shuconmedai.com/tools/bed-turnover-rate-calculator/): bed turnover rate and turnover interval
 - [Average daily census calculator](https://shuconmedai.com/tools/average-daily-census-calculator/): average daily census and implied occupancy
 - [Pharmacy revenue leakage case study](https://shuconmedai.com/case-study/hospital-pharmacy-revenue-leakage/)
+- [Hospital Google rating case study](https://shuconmedai.com/case-study/hospital-google-reviews-whatsapp-feedback/): WhatsApp feedback on report delivery lifted a hospital's Google rating from 3.8 to 4.2 in five weeks
 - [ARPOB formula and benchmarks](https://shuconmedai.com/blog/arpob-hospital-guide.html)
 - [Hospital pharmacy reconciliation guide](https://shuconmedai.com/blog/pharmacy-inventory-reconciliation.html)
 - [How fragmented hospital software causes revenue loss](https://shuconmedai.com/blog/fragmented-hospital-software.html)
