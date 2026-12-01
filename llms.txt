@@ -39,6 +39,7 @@
 
 ## Guides
 <!-- AUTO:LLMS:START -->
+- [AI Agents vs RPA vs Chatbots in Healthcare: Which One Fits Which Hospital Task?](https://shuconmedai.com/blog/ai-vs-rpa-healthcare.html): AI agents vs RPA vs chatbots in healthcare: what each one does, where each fits in a hospital, and a task-by-task table to pick the right tool.
 - [ABC VED Analysis in Hospital Inventory: Method and Example](https://shuconmedai.com/blog/abc-ved-analysis-hospital-inventory.html): ABC VED analysis ranks hospital inventory by consumption value and clinical criticality. See the matrix, a worked INR example and how often to review.
 - [Hospital Discharge Process: How to Reduce Discharge TAT](https://shuconmedai.com/blog/discharge-process-tat.html): Discharge TAT measures the time from discharge order to patient exit. See the discharge process, the formula, common bottlenecks and how to cut delays.
 - [Agentic AI in Healthcare: What It Means, Hospital Examples and Risks](https://shuconmedai.com/blog/agentic-ai-in-healthcare.html): What agentic AI in healthcare means, how it differs from generative AI, hospital examples, autonomy levels and a six-point test for agent washing.

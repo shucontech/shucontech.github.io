@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Mon, 30 Nov 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Tue, 01 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>AI Agents vs RPA vs Chatbots in Healthcare: Which One Fits Which Hospital Task?</title>
+			<link>https://shuconmedai.com/blog/ai-vs-rpa-healthcare.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/ai-vs-rpa-healthcare.html</guid>
+			<pubDate>Tue, 01 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Healthcare AI</category>
+			<description>AI agents vs RPA vs chatbots in healthcare: what each one does, where each fits in a hospital, and a task-by-task table to pick the right tool.</description>
+		</item>
 		<item>
 			<title>ABC VED Analysis in Hospital Inventory: Method and Example</title>
 			<link>https://shuconmedai.com/blog/abc-ved-analysis-hospital-inventory.html</link>
