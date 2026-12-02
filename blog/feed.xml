@@ -6,7 +6,23 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Tue, 01 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Thu, 03 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>AI for Hospital Insurance Claims: What It Can Do and What Stays With Your TPA Desk</title>
+			<link>https://shuconmedai.com/blog/ai-for-insurance-claims.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/ai-for-insurance-claims.html</guid>
+			<pubDate>Thu, 03 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Healthcare AI</category>
+			<description>How hospitals use AI for insurance claims: document checks, pre-authorisation, query replies and follow-up, and what must stay with your TPA desk.</description>
+		</item>
+		<item>
+			<title>How to Increase Hospital Revenue: 15 Proven Strategies</title>
+			<link>https://shuconmedai.com/blog/how-to-increase-hospital-revenue.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/how-to-increase-hospital-revenue.html</guid>
+			<pubDate>Wed, 02 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Growth &amp; strategy</category>
+			<description>15 ways to increase hospital revenue in India: stop leakage, reduce discounts and denials, improve payer mix and grow patient volume, with an example.</description>
+		</item>
 		<item>
 			<title>AI Agents vs RPA vs Chatbots in Healthcare: Which One Fits Which Hospital Task?</title>
 			<link>https://shuconmedai.com/blog/ai-vs-rpa-healthcare.html</link>
@@ -230,22 +246,6 @@
 			<pubDate>Thu, 30 Jul 2026 06:00:00 +0530</pubDate>
 			<category>Pharmacy &amp; inventory</category>
 			<description>Match dispensing, stock and billing continuously so medicine never leaves without a bill.</description>
-		</item>
-		<item>
-			<title>Why Fragmented Hospital Software Causes Revenue Leakage</title>
-			<link>https://shuconmedai.com/blog/fragmented-hospital-software.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/fragmented-hospital-software.html</guid>
-			<pubDate>Thu, 30 Jul 2026 06:00:00 +0530</pubDate>
-			<category>Hospital software</category>
-			<description>Why siloed hospital systems leak money, and how one shared transaction model closes the gaps.</description>
-		</item>
-		<item>
-			<title>What is ARPOB in a Hospital? Full Form, Formula and Benchmarks</title>
-			<link>https://shuconmedai.com/blog/arpob-hospital-guide.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/arpob-hospital-guide.html</guid>
-			<pubDate>Thu, 30 Jul 2026 06:00:00 +0530</pubDate>
-			<category>Hospital finance</category>
-			<description>Average Revenue Per Occupied Bed: the formula, India benchmarks and what drags it down.</description>
 		</item>
 	</channel>
 </rss>

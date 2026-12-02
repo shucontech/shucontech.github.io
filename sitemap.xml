@@ -235,6 +235,18 @@
 	</url>
 <!-- AUTO:SITEMAP:START -->
 	<url>
+		<loc>https://shuconmedai.com/blog/ai-for-insurance-claims.html</loc>
+		<lastmod>2026-12-03</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.7</priority>
+	</url>
+	<url>
+		<loc>https://shuconmedai.com/blog/how-to-increase-hospital-revenue.html</loc>
+		<lastmod>2026-12-02</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.7</priority>
+	</url>
+	<url>
 		<loc>https://shuconmedai.com/blog/ai-vs-rpa-healthcare.html</loc>
 		<lastmod>2026-12-01</lastmod>
 		<changefreq>monthly</changefreq>

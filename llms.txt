@@ -39,6 +39,8 @@
 
 ## Guides
 <!-- AUTO:LLMS:START -->
+- [AI for Hospital Insurance Claims: What It Can Do and What Stays With Your TPA Desk](https://shuconmedai.com/blog/ai-for-insurance-claims.html): How hospitals use AI for insurance claims: document checks, pre-authorisation, query replies and follow-up, and what must stay with your TPA desk.
+- [How to Increase Hospital Revenue: 15 Proven Strategies](https://shuconmedai.com/blog/how-to-increase-hospital-revenue.html): 15 ways to increase hospital revenue in India: stop leakage, reduce discounts and denials, improve payer mix and grow patient volume, with an example.
 - [AI Agents vs RPA vs Chatbots in Healthcare: Which One Fits Which Hospital Task?](https://shuconmedai.com/blog/ai-vs-rpa-healthcare.html): AI agents vs RPA vs chatbots in healthcare: what each one does, where each fits in a hospital, and a task-by-task table to pick the right tool.
 - [ABC VED Analysis in Hospital Inventory: Method and Example](https://shuconmedai.com/blog/abc-ved-analysis-hospital-inventory.html): ABC VED analysis ranks hospital inventory by consumption value and clinical criticality. See the matrix, a worked INR example and how often to review.
 - [Hospital Discharge Process: How to Reduce Discharge TAT](https://shuconmedai.com/blog/discharge-process-tat.html): Discharge TAT measures the time from discharge order to patient exit. See the discharge process, the formula, common bottlenecks and how to cut delays.
