@@ -1040,7 +1040,7 @@
   border-radius: 20px;
   background: #fff;
 }
-.trust-card.abdm { grid-row: span 2; }
+.trust-card.abdm { grid-row: span 3; }
 .trust-card-head {
   display: flex;
   align-items: center;
@@ -1060,6 +1060,7 @@
   border-radius: 14px;
 }
 .trust-mark svg { width: 28px; height: 28px; }
+.trust-mark.sec { color: #0f7a55; background: #e3f6ee; }
 .trust-mark.pay { color: #2f52d6; background: #e8eefc; }
 .trust-mark.wa { color: #fff; background: #25d366; }
 .trust-card small {
