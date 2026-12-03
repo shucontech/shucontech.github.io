@@ -127,11 +127,11 @@
 .article-layout .prose { grid-column: 1; grid-row: 1; width: auto; max-width: 760px; margin: 0; padding-top: 44px; }
 .article-rail {
   grid-column: 2; grid-row: 1;
-  position: sticky; top: 92px;
-  max-height: calc(100vh - 112px); overflow: auto;
+  position: sticky; top: 24px;
+  max-height: calc(100vh - 48px); overflow: auto;
   padding: 44px 0 40px; scrollbar-width: thin;
 }
-.prose h2[id], .prose h3[id] { scroll-margin-top: 92px; }
+.prose h2[id], .prose h3[id] { scroll-margin-top: 24px; }
 
 /* Table of contents */
 .toc summary {

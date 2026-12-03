@@ -88,7 +88,6 @@
 
   /* Scroll-driven UI */
   var backTop = document.getElementById('back-top');
-  var sticky = null;
   var progress = null;
   var article = document.querySelector('article .prose, article.article, .prose');
   if (article && /\/blog\/[^/]+\.html$/.test(path) && !/index\.html$/.test(path)) {
@@ -98,12 +97,6 @@
     document.body.appendChild(progress);
   }
 
-  var contact = document.getElementById('contact');
-  var heroEl = document.querySelector('.agent-hero, .landing-hero, .commercial-hero, .blog-hero, .article-head, header');
-  sticky = document.createElement('div');
-  sticky.className = 'sticky-cta';
-  sticky.innerHTML = '<span>See an agent run on your workflow</span><a href="' + link((root || './') + '#contact') + '" data-event="demo_clicked">Book a demo</a>';
-  document.body.appendChild(sticky);
 
   /* WhatsApp: floating button + one-time CEO modal after 15s */
   var WA_URL = 'https://wa.me/918755504999?text=' + encodeURIComponent('Hi Saksham, I found Shucon MedAI and would like to discuss AI agents for our hospital.');
@@ -171,24 +164,13 @@
     setTimeout(showWaPrompt, 60000);
   }
 
-  var contactVisible = false;
-  if (contact && 'IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      contactVisible = entries[0].isIntersecting;
-      onScroll();
-    }, { threshold: 0.05 }).observe(contact);
-  }
-
   var ticking = false;
   var updateToc = null;
   function onScroll() {
     var y = window.scrollY;
-    var heroBottom = heroEl ? heroEl.getBoundingClientRect().bottom + y : 600;
-    if (nav) nav.classList.toggle('is-scrolled', y > 8);
     if (backTop) backTop.classList.toggle('show', y > 900);
     waFab.classList.toggle('is-compact', y > 320);
     if (updateToc) updateToc();
-    sticky.classList.toggle('show', y > heroBottom - 80 && !contactVisible && !document.querySelector('.demo-modal[open]'));
     if (progress) {
       var rect = article.getBoundingClientRect();
       var total = rect.height - window.innerHeight * 0.6;
