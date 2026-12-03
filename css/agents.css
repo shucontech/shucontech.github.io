@@ -1023,3 +1023,98 @@
   .agent-section,
   .landing-section { padding: 76px 0; }
 }
+
+/* Compliance and integration partners (ABDM, Razorpay, WhatsApp) */
+.trust-stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 18px;
+}
+.section-head + .trust-stack { margin-top: 38px; }
+.trust-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fff;
+}
+.trust-card.abdm { grid-row: span 2; }
+.trust-card-head {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.trust-logo {
+  flex: none;
+  width: 104px;
+  height: auto;
+}
+.trust-mark {
+  display: grid;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border-radius: 14px;
+}
+.trust-mark svg { width: 28px; height: 28px; }
+.trust-mark.pay { color: #2f52d6; background: #e8eefc; }
+.trust-mark.wa { color: #fff; background: #25d366; }
+.trust-card small {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.trust-card h3 {
+  margin: 0;
+  color: var(--ink-2);
+  font-family: var(--sans);
+  font-size: 22px;
+  letter-spacing: -.02em;
+}
+.trust-card > p { margin: 0; color: var(--muted); font-size: 15px; }
+.milestones {
+  display: grid;
+  gap: 10px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.milestones li {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 14px;
+  align-items: start;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #f7f9fc;
+}
+.milestones li > b {
+  display: grid;
+  height: 32px;
+  place-items: center;
+  border-radius: 9px;
+  color: #c2410c;
+  background: #fdeee6;
+  font-size: 14px;
+  font-weight: 800;
+}
+.milestones span b { display: block; color: var(--ink-2); font-size: 14.5px; }
+.milestones span { color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+.trust-card .suite-link { margin-top: auto; }
+
+@media (max-width: 980px) {
+  .trust-stack { grid-template-columns: 1fr; }
+  .trust-card.abdm { grid-row: auto; }
+}
+@media (max-width: 720px) {
+  .trust-card { padding: 22px; }
+  .trust-logo { width: 84px; }
+}
