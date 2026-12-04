@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Thu, 03 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Fri, 04 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>Patient Follow-Up Calls After Discharge: Script, Timing and Automation</title>
+			<link>https://shuconmedai.com/blog/patient-follow-up-calls-after-discharge.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/patient-follow-up-calls-after-discharge.html</guid>
+			<pubDate>Fri, 04 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Patient experience</category>
+			<description>How to run patient follow-up calls after discharge: when to call, a sample call script, escalation rules and what hospitals can safely automate.</description>
+		</item>
 		<item>
 			<title>AI for Hospital Insurance Claims: What It Can Do and What Stays With Your TPA Desk</title>
 			<link>https://shuconmedai.com/blog/ai-for-insurance-claims.html</link>
@@ -238,14 +246,6 @@
 			<pubDate>Thu, 30 Jul 2026 06:00:00 +0530</pubDate>
 			<category>Hospital finance</category>
 			<description>The seven most common leaks between departments, and how to detect and stop them.</description>
-		</item>
-		<item>
-			<title>Pharmacy Inventory Reconciliation: Definition, Formula and Leakage Fixes</title>
-			<link>https://shuconmedai.com/blog/pharmacy-inventory-reconciliation.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/pharmacy-inventory-reconciliation.html</guid>
-			<pubDate>Thu, 30 Jul 2026 06:00:00 +0530</pubDate>
-			<category>Pharmacy &amp; inventory</category>
-			<description>Match dispensing, stock and billing continuously so medicine never leaves without a bill.</description>
 		</item>
 	</channel>
 </rss>
