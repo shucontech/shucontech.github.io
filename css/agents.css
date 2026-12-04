@@ -1024,98 +1024,60 @@
   .landing-section { padding: 76px 0; }
 }
 
-/* Compliance and integration partners (ABDM, Razorpay, WhatsApp) */
-.trust-stack {
+/* Compliance and integration partners: one slim strip of badges */
+.partner-band {
+  border-bottom: 1px solid var(--line);
+  background: #f6f8fc;
+}
+.partner-strip {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  gap: 18px;
+  grid-template-columns: auto repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: 28px;
+  padding: 24px 0;
 }
-.section-head + .trust-stack { margin-top: 38px; }
-.trust-card {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  padding: 28px;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  background: #fff;
+.partner-label {
+  max-width: 120px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  line-height: 1.4;
+  text-transform: uppercase;
 }
-.trust-card.abdm { grid-row: span 3; }
-.trust-card-head {
+.partner {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 12px;
+  min-width: 0;
 }
-.trust-logo {
-  flex: none;
-  width: 104px;
-  height: auto;
+.partner-logo { flex: none; width: 50px; height: auto; }
+.partner b { display: block; color: var(--ink-2); font-size: 15px; line-height: 1.3; }
+.partner small { display: block; color: var(--muted); font-size: 13px; line-height: 1.4; }
+.partner .ms { display: flex; gap: 4px; margin-top: 3px; cursor: help; }
+.partner .ms i {
+  padding: 1px 7px;
+  border-radius: 6px;
+  color: #c2410c;
+  background: #fdeee6;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 800;
 }
 .trust-mark {
   display: grid;
   flex: none;
-  width: 52px;
-  height: 52px;
+  width: 44px;
+  height: 44px;
   place-items: center;
-  border-radius: 14px;
+  border-radius: 12px;
 }
-.trust-mark svg { width: 28px; height: 28px; }
+.trust-mark svg { width: 24px; height: 24px; }
 .trust-mark.sec { color: #0f7a55; background: #e3f6ee; }
 .trust-mark.pay { color: #2f52d6; background: #e8eefc; }
 .trust-mark.wa { color: #fff; background: #25d366; }
-.trust-card small {
-  display: block;
-  margin-bottom: 4px;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-}
-.trust-card h3 {
-  margin: 0;
-  color: var(--ink-2);
-  font-family: var(--sans);
-  font-size: 22px;
-  letter-spacing: -.02em;
-}
-.trust-card > p { margin: 0; color: var(--muted); font-size: 15px; }
-.milestones {
-  display: grid;
-  gap: 10px;
-  margin: 4px 0 0;
-  padding: 0;
-  list-style: none;
-}
-.milestones li {
-  display: grid;
-  grid-template-columns: 44px 1fr;
-  gap: 14px;
-  align-items: start;
-  padding: 14px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: #f7f9fc;
-}
-.milestones li > b {
-  display: grid;
-  height: 32px;
-  place-items: center;
-  border-radius: 9px;
-  color: #c2410c;
-  background: #fdeee6;
-  font-size: 14px;
-  font-weight: 800;
-}
-.milestones span b { display: block; color: var(--ink-2); font-size: 14.5px; }
-.milestones span { color: var(--muted); font-size: 13.5px; line-height: 1.5; }
-.trust-card .suite-link { margin-top: auto; }
 
 @media (max-width: 980px) {
-  .trust-stack { grid-template-columns: 1fr; }
-  .trust-card.abdm { grid-row: auto; }
-}
-@media (max-width: 720px) {
-  .trust-card { padding: 22px; }
-  .trust-logo { width: 84px; }
+  .partner-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; }
+  .partner-label { grid-column: 1 / -1; max-width: none; }
 }

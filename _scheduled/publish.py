@@ -527,7 +527,7 @@ def main():
 
     writes['blog/feed.xml'] = feed_xml(newest)
 
-    edit('index.html', lambda t: replace_block(t, 'HOME-GUIDES', guides_block(newest[:6], 'Latest guides for hospital leaders', ''), 'index.html'))
+    edit('index.html', lambda t: replace_block(t, 'HOME-GUIDES', guides_block(newest[:3], 'Latest guides for hospital leaders', ''), 'index.html'))
 
     for page, prods in PRODUCT_PAGES.items():
         items = pinned_first([p for p in newest if p['product'] in prods])[:6]
