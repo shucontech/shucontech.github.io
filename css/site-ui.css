@@ -10,17 +10,13 @@
 }
 
 /* Unified dark navigation */
+/* Not sticky: the header stays at the top of the page and scrolls away with it */
 .nav.agent-nav {
-  background: rgba(7, 11, 23, .94);
-  border-bottom: 1px solid transparent;
+  position: relative;
+  top: auto;
+  background: #070b17;
+  border-bottom: 1px solid rgba(255, 255, 255, .07);
   box-shadow: none;
-  backdrop-filter: saturate(160%) blur(14px);
-  -webkit-backdrop-filter: saturate(160%) blur(14px);
-  transition: border-color .25s ease, box-shadow .25s ease;
-}
-.nav.agent-nav.is-scrolled {
-  border-bottom-color: rgba(255, 255, 255, .07);
-  box-shadow: 0 10px 30px rgba(3, 6, 15, .35);
 }
 .agent-nav .nav-logo img { width: auto; height: 40px; }
 .agent-nav .nav-links a { position: relative; color: #b8c3dd; }
@@ -46,6 +42,8 @@
 
 @media (max-width: 1080px) {
   .agent-nav .nav-links {
+    position: absolute;
+    inset: 100% 0 auto 0;
     background: #0b1122;
     border-bottom: 1px solid rgba(255, 255, 255, .08);
     box-shadow: 0 24px 40px rgba(0, 0, 0, .45);
@@ -110,42 +108,12 @@
   background: linear-gradient(90deg, var(--ui-violet), var(--ui-cyan));
 }
 
-/* Back-to-top and mobile sticky CTA */
+/* Back-to-top */
 #back-top { background: #10182d; box-shadow: 0 12px 28px rgba(7, 11, 23, .35); }
-.sticky-cta {
-  position: fixed;
-  right: 12px;
-  bottom: 12px;
-  left: 12px;
-  z-index: 95;
-  display: none;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 10px 10px 10px 18px;
-  border: 1px solid rgba(255, 255, 255, .1);
-  border-radius: 18px;
-  color: #fff;
-  background: rgba(7, 11, 23, .94);
-  box-shadow: 0 18px 40px rgba(3, 6, 15, .45);
-  backdrop-filter: blur(12px);
-  transform: translateY(140%);
-  transition: transform .35s cubic-bezier(.2, .7, .2, 1);
-}
-.sticky-cta.show { transform: none; }
-.sticky-cta span { font-size: 13.5px; font-weight: 600; line-height: 1.3; }
-.sticky-cta a {
-  flex: none;
-  padding: 11px 16px;
-  border-radius: 12px;
-  color: #0b1020;
-  background: #fff;
-  font-size: 14px;
-  font-weight: 700;
-}
 @media (max-width: 720px) {
-  .sticky-cta { display: flex; }
   #back-top { display: none; }
+  /* Room for the WhatsApp button so it never sits on the last footer line */
+  .footer { padding-bottom: 120px; }
 }
 
 /* WhatsApp CEO contact */
@@ -364,13 +332,9 @@
 .blog-hero p, .commercial-hero .hero-lead { color: #aebbd8; }
 .post-card.feat .pc-side { background: radial-gradient(420px 260px at 85% 10%, rgba(124, 92, 255, .3), transparent 70%), #0b1122; }
 
-@media (max-width: 720px) {
-  .footer { padding-bottom: 110px; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .js-reveal [data-reveal] { opacity: 1; transform: none; transition: none; }
-  .sticky-cta, .demo-modal[open] { transition: none; animation: none; }
+  .demo-modal[open] { transition: none; animation: none; }
 }
 
 /* Scheduled-content blocks: breadcrumbs, author box, auto-maintained guide lists */

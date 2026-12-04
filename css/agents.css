@@ -1023,3 +1023,61 @@
   .agent-section,
   .landing-section { padding: 76px 0; }
 }
+
+/* Compliance and integration partners: one slim strip of badges */
+.partner-band {
+  border-bottom: 1px solid var(--line);
+  background: #f6f8fc;
+}
+.partner-strip {
+  display: grid;
+  grid-template-columns: auto repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: 28px;
+  padding: 24px 0;
+}
+.partner-label {
+  max-width: 120px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.partner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.partner-logo { flex: none; width: 50px; height: auto; }
+.partner b { display: block; color: var(--ink-2); font-size: 15px; line-height: 1.3; }
+.partner small { display: block; color: var(--muted); font-size: 13px; line-height: 1.4; }
+.partner .ms { display: flex; gap: 4px; margin-top: 3px; cursor: help; }
+.partner .ms i {
+  padding: 1px 7px;
+  border-radius: 6px;
+  color: #c2410c;
+  background: #fdeee6;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 800;
+}
+.trust-mark {
+  display: grid;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 12px;
+}
+.trust-mark svg { width: 24px; height: 24px; }
+.trust-mark.sec { color: #0f7a55; background: #e3f6ee; }
+.trust-mark.pay { color: #2f52d6; background: #e8eefc; }
+.trust-mark.wa { color: #fff; background: #25d366; }
+
+@media (max-width: 980px) {
+  .partner-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; }
+  .partner-label { grid-column: 1 / -1; max-width: none; }
+}

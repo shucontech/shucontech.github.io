@@ -2,6 +2,12 @@
 
 > Shucon MedAI builds healthcare AI agents and a connected hospital operations platform for hospitals, nursing homes, hospital groups and diagnostic centres in India and the UAE. Agents detect revenue leakage, move insurance claims forward, handle patient calls, and tell every stakeholder what needs to happen next. They run over existing hospital software or natively on the Shucon hospital management system. Founded by Saksham Gupta, a former Microsoft engineer on the core Microsoft AI Copilot team.
 
+## Compliance and integration partners
+- ABDM compliant across milestones M1, M2 and M3: ABHA creation and verification (M1), sharing health records as a health information provider, HIP (M2), and accessing records as a health information user, HIU (M3), always with patient consent. Details on the [hospital management system page](https://shuconmedai.com/platform/hospital-management-system/#compliance).
+- WASA compliant: Shucon has cleared a Web Application Security Assessment (WASA), the independent security audit ABDM requires before an application goes live.
+- Payment integration partner: Razorpay, for online bills, deposits and advances by UPI, cards and net banking.
+- Messaging partner: WhatsApp, for appointment reminders, report delivery, follow-ups and patient feedback.
+
 ## AI agents
 - [Healthcare AI agents overview](https://shuconmedai.com/ai-agents/): All Shucon MedAI agent suites and how they work together.
 - [Revenue leakage detection agents](https://shuconmedai.com/agents/revenue-leakage/): Reconcile billing, pharmacy, inventory, cancellations and claims to find and recover lost hospital revenue.
