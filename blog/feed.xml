@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Fri, 04 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Mon, 07 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>Hospital MIS Report: Format, Metrics and Daily Dashboard</title>
+			<link>https://shuconmedai.com/blog/hospital-mis-report.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/hospital-mis-report.html</guid>
+			<pubDate>Mon, 07 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Hospital operations</category>
+			<description>A hospital MIS report format you can adapt: daily metrics for occupancy, revenue, claims, pharmacy and discharge, with formulas and action owners.</description>
+		</item>
 		<item>
 			<title>Patient Follow-Up Calls After Discharge: Script, Timing and Automation</title>
 			<link>https://shuconmedai.com/blog/patient-follow-up-calls-after-discharge.html</link>
@@ -238,14 +246,6 @@
 			<pubDate>Wed, 07 Oct 2026 06:00:00 +0530</pubDate>
 			<category>Hospital finance</category>
 			<description>ALOS means Average Length of Stay: inpatient days ÷ discharges. See the formula, a worked example, indicative benchmarks and safe ways to reduce it.</description>
-		</item>
-		<item>
-			<title>Revenue Leakage in Hospitals: 7 Silent Ways You&#x27;re Losing Money</title>
-			<link>https://shuconmedai.com/blog/hospital-revenue-leakage-guide.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/hospital-revenue-leakage-guide.html</guid>
-			<pubDate>Thu, 30 Jul 2026 06:00:00 +0530</pubDate>
-			<category>Hospital finance</category>
-			<description>The seven most common leaks between departments, and how to detect and stop them.</description>
 		</item>
 	</channel>
 </rss>

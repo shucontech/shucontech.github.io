@@ -235,6 +235,12 @@
 	</url>
 <!-- AUTO:SITEMAP:START -->
 	<url>
+		<loc>https://shuconmedai.com/blog/hospital-mis-report.html</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.7</priority>
+	</url>
+	<url>
 		<loc>https://shuconmedai.com/blog/patient-follow-up-calls-after-discharge.html</loc>
 		<lastmod>2026-12-04</lastmod>
 		<changefreq>monthly</changefreq>

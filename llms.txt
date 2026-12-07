@@ -45,6 +45,7 @@
 
 ## Guides
 <!-- AUTO:LLMS:START -->
+- [Hospital MIS Report: Format, Metrics and Daily Dashboard](https://shuconmedai.com/blog/hospital-mis-report.html): A hospital MIS report format you can adapt: daily metrics for occupancy, revenue, claims, pharmacy and discharge, with formulas and action owners.
 - [Patient Follow-Up Calls After Discharge: Script, Timing and Automation](https://shuconmedai.com/blog/patient-follow-up-calls-after-discharge.html): How to run patient follow-up calls after discharge: when to call, a sample call script, escalation rules and what hospitals can safely automate.
 - [AI for Hospital Insurance Claims: What It Can Do and What Stays With Your TPA Desk](https://shuconmedai.com/blog/ai-for-insurance-claims.html): How hospitals use AI for insurance claims: document checks, pre-authorisation, query replies and follow-up, and what must stay with your TPA desk.
 - [How to Increase Hospital Revenue: 15 Proven Strategies](https://shuconmedai.com/blog/how-to-increase-hospital-revenue.html): 15 ways to increase hospital revenue in India: stop leakage, reduce discounts and denials, improve payer mix and grow patient volume, with an example.
