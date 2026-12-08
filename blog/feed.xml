@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Mon, 07 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Tue, 08 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>AI in Revenue Cycle Management: How Hospitals Use It to Stop Leakage and Collect Faster</title>
+			<link>https://shuconmedai.com/blog/ai-revenue-cycle-management.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/ai-revenue-cycle-management.html</guid>
+			<pubDate>Tue, 08 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Healthcare AI</category>
+			<description>How hospitals use AI in revenue cycle management: charge capture checks, claim readiness and follow-up, what to automate first and what to measure.</description>
+		</item>
 		<item>
 			<title>Hospital MIS Report: Format, Metrics and Daily Dashboard</title>
 			<link>https://shuconmedai.com/blog/hospital-mis-report.html</link>
@@ -238,14 +246,6 @@
 			<pubDate>Fri, 09 Oct 2026 06:00:00 +0530</pubDate>
 			<category>Insurance &amp; claims</category>
 			<description>The common reasons TPAs and insurers reject hospital claims, from incomplete papers to bill mismatches, and stage-wise steps to prevent them.</description>
-		</item>
-		<item>
-			<title>What is ALOS in a Hospital? Average Length of Stay Formula, Example and How to Improve It</title>
-			<link>https://shuconmedai.com/blog/alos-average-length-of-stay.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/alos-average-length-of-stay.html</guid>
-			<pubDate>Wed, 07 Oct 2026 06:00:00 +0530</pubDate>
-			<category>Hospital finance</category>
-			<description>ALOS means Average Length of Stay: inpatient days ÷ discharges. See the formula, a worked example, indicative benchmarks and safe ways to reduce it.</description>
 		</item>
 	</channel>
 </rss>
