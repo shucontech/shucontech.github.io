@@ -31,6 +31,7 @@ go_live,slug,working_title,primary_keyword,category,product,status
 2026-12-07,hospital-mis-report,"Hospital MIS Report: Format, Metrics and Daily Dashboard",hospital mis report format,Hospital operations,stakeholder-action,written
 2026-12-08,ai-revenue-cycle-management,AI in Revenue Cycle Management: How Hospitals Use It to Stop Leakage and Collect Faster,ai in revenue cycle management,Healthcare AI,revenue-leakage,written
 2026-12-09,unbilled-services-audit,Unbilled Services Audit: How to Find Missed Hospital Charges,unbilled services hospital,Revenue leakage,revenue-leakage,written
+2026-12-09,is-abdm-mandatory-for-hospitals,Is ABDM Mandatory for Hospitals in India?,is abdm mandatory for hospitals,Hospital software,hms,written
 2026-12-10,human-in-the-loop-ai-healthcare,Human-in-the-Loop AI in Healthcare: Safe Automation Explained,human in the loop ai healthcare,Healthcare AI,custom-ai,written
 2026-12-11,hms-implementation-plan,"HMS Implementation Plan: Timeline, Steps and Common Mistakes",hms implementation,Hospital software,hms,written
 2026-12-14,clean-claim-rate-denial-rate,Clean Claim Rate and Denial Rate: Formulas for Hospitals,clean claim rate formula,Insurance & claims,insurance-claims,written
@@ -143,7 +144,7 @@ go_live,slug,working_title,primary_keyword,category,product,status
 2027-08-20,hospital-housekeeping-bed-turnaround,Housekeeping and Bed Turnaround Time,bed turnaround time,Hospital operations,stakeholder-action,brief
 2027-08-23,hospital-digital-transformation,Hospital Digital Transformation Roadmap,hospital digital transformation,Hospital software,hms,brief
 2027-08-25,ai-stakeholder-action-queues,From Dashboards to Action Queues,hospital action queue,Healthcare AI,ai-agents,brief
-2027-08-27,abdm-integration-hospitals,ABDM Integration for Hospitals [fact-check],abdm integration,Compliance,insurance-claims,brief - needs fact-check
+2027-08-27,abdm-integration-hospitals,ABDM Integration for Hospitals [fact-check],abdm integration,Compliance,insurance-claims,covered by /abdm-compliance/ and /abdm-milestones/ pages
 2027-08-30,medical-records-department,Medical Records Department (MRD) Management,mrd hospital,Hospital operations,stakeholder-action,brief
 2027-09-01,hospital-uae-revenue-leakage,Revenue Leakage in UAE Hospitals,revenue leakage uae,UAE,ai-agents,brief
 2027-09-03,starting-nursing-home-india,Starting a Nursing Home in India,start nursing home,Growth & strategy,revenue-leakage,brief
