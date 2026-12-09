@@ -21,6 +21,9 @@
 - [Hospital management system (HMS)](https://shuconmedai.com/platform/hospital-management-system/): OPD, IPD, EMR, billing, pharmacy, inventory, lab, radiology, OT, insurance and analytics.
 - [Diagnostic centre, lab and radiology software](https://shuconmedai.com/solutions/diagnostics-centres/): Bookings, samples, Shucon's own LIS, RIS and PACS integrated with billing, reporting and referrals.
 - [AI for hospitals in the UAE](https://shuconmedai.com/uae-hospital-ai/)
+- [ABDM-compliant HMIS software](https://shuconmedai.com/abdm-compliant-hms/): Shucon's hospital management system, ABDM compliant across M1, M2 and M3 and WASA compliant, for hospitals, medical colleges, scheme-empanelled hospitals and diagnostic centres.
+- [ABDM compliance for hospitals](https://shuconmedai.com/abdm-compliance/): what ABDM compliance means, who has to comply in 2026 (NMC medical colleges, scheme-empanelled hospitals in some states), HFR, HPR and ABHA requirements and a 7-step checklist.
+- [ABDM milestones M1, M2 and M3 explained](https://shuconmedai.com/abdm-milestones/): ABHA, HIP, HIU, consent manager, WASA and how software becomes ABDM certified.
 - [What is HMIS? Full form and modules](https://shuconmedai.com/hmis/): Hospital Management Information System explained, HMIS for clinics, HMIS and LIMS.
 - [What is PACS? Full form in radiology](https://shuconmedai.com/pacs/): Picture Archiving and Communication System explained, PACS vs RIS, DICOM, choosing a PACS, and Shucon's PACS with integrated RIS, LIS and billing.
 - [What is a radiology information system (RIS)?](https://shuconmedai.com/ris/): RIS functions, workflow, RIS vs PACS, choosing a RIS, and Shucon's RIS with integrated PACS, LIS and billing.
@@ -46,6 +49,7 @@
 
 ## Guides
 <!-- AUTO:LLMS:START -->
+- [Is ABDM Mandatory for Hospitals in India? Who Must Comply in 2026](https://shuconmedai.com/blog/is-abdm-mandatory-for-hospitals.html): Is ABDM mandatory for hospitals? See which hospitals regulators now require to run ABDM-compliant HMIS in 2026, and the steps to become compliant.
 - [Unbilled Services Audit: How to Find Missed Hospital Charges](https://shuconmedai.com/blog/unbilled-services-audit.html): Unbilled services are care delivered but never charged. See how to audit OT, pharmacy, nursing and diagnostics against the bill, with an INR example.
 - [AI in Revenue Cycle Management: How Hospitals Use It to Stop Leakage and Collect Faster](https://shuconmedai.com/blog/ai-revenue-cycle-management.html): How hospitals use AI in revenue cycle management: charge capture checks, claim readiness and follow-up, what to automate first and what to measure.
 - [Hospital MIS Report: Format, Metrics and Daily Dashboard](https://shuconmedai.com/blog/hospital-mis-report.html): A hospital MIS report format you can adapt: daily metrics for occupancy, revenue, claims, pharmacy and discharge, with formulas and action owners.

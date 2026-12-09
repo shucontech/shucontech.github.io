@@ -8,6 +8,14 @@
 		<language>en-IN</language>
 		<lastBuildDate>Wed, 09 Dec 2026 06:00:00 +0530</lastBuildDate>
 		<item>
+			<title>Is ABDM Mandatory for Hospitals in India? Who Must Comply in 2026</title>
+			<link>https://shuconmedai.com/blog/is-abdm-mandatory-for-hospitals.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/is-abdm-mandatory-for-hospitals.html</guid>
+			<pubDate>Wed, 09 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Hospital software</category>
+			<description>Is ABDM mandatory for hospitals? See which hospitals regulators now require to run ABDM-compliant HMIS in 2026, and the steps to become compliant.</description>
+		</item>
+		<item>
 			<title>Unbilled Services Audit: How to Find Missed Hospital Charges</title>
 			<link>https://shuconmedai.com/blog/unbilled-services-audit.html</link>
 			<guid isPermaLink="true">https://shuconmedai.com/blog/unbilled-services-audit.html</guid>
@@ -238,14 +246,6 @@
 			<pubDate>Wed, 14 Oct 2026 06:00:00 +0530</pubDate>
 			<category>Hospital software</category>
 			<description>The complete list of hospital management system modules: OPD, IPD, billing, pharmacy, lab, inventory, TPA and MIS, and which to roll out first.</description>
-		</item>
-		<item>
-			<title>Bed Occupancy Rate Formula: How to Calculate Hospital Occupancy and Use It</title>
-			<link>https://shuconmedai.com/blog/bed-occupancy-rate-formula.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/bed-occupancy-rate-formula.html</guid>
-			<pubDate>Mon, 12 Oct 2026 06:00:00 +0530</pubDate>
-			<category>Hospital finance</category>
-			<description>Bed occupancy rate = occupied bed days ÷ available bed days × 100. See a worked monthly example, which beds to count and how to read the result.</description>
 		</item>
 	</channel>
 </rss>
