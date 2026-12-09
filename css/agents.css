@@ -1076,8 +1076,13 @@
 .trust-mark.sec { color: #0f7a55; background: #e3f6ee; }
 .trust-mark.pay { color: #2f52d6; background: #e8eefc; }
 .trust-mark.wa { color: #fff; background: #25d366; }
+.trust-mark.res { color: #7c3aed; background: #f1eafe; }
+.partner-strip-5 { grid-template-columns: auto repeat(5, minmax(0, 1fr)); gap: 24px; }
+.partner-link { color: inherit; text-decoration: none; }
+.partner-link:hover b, .partner-link:focus-visible b { color: var(--accent-deep, #1d4ed8); text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 980px) {
   .partner-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; }
+  .partner-strip-5 .partner-link { grid-column: 1 / -1; }
   .partner-label { grid-column: 1 / -1; max-width: none; }
 }
