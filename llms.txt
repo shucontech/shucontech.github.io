@@ -45,6 +45,7 @@
 
 ## Guides
 <!-- AUTO:LLMS:START -->
+- [Unbilled Services Audit: How to Find Missed Hospital Charges](https://shuconmedai.com/blog/unbilled-services-audit.html): Unbilled services are care delivered but never charged. See how to audit OT, pharmacy, nursing and diagnostics against the bill, with an INR example.
 - [AI in Revenue Cycle Management: How Hospitals Use It to Stop Leakage and Collect Faster](https://shuconmedai.com/blog/ai-revenue-cycle-management.html): How hospitals use AI in revenue cycle management: charge capture checks, claim readiness and follow-up, what to automate first and what to measure.
 - [Hospital MIS Report: Format, Metrics and Daily Dashboard](https://shuconmedai.com/blog/hospital-mis-report.html): A hospital MIS report format you can adapt: daily metrics for occupancy, revenue, claims, pharmacy and discharge, with formulas and action owners.
 - [Patient Follow-Up Calls After Discharge: Script, Timing and Automation](https://shuconmedai.com/blog/patient-follow-up-calls-after-discharge.html): How to run patient follow-up calls after discharge: when to call, a sample call script, escalation rules and what hospitals can safely automate.

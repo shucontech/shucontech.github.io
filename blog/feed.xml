@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Tue, 08 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Wed, 09 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>Unbilled Services Audit: How to Find Missed Hospital Charges</title>
+			<link>https://shuconmedai.com/blog/unbilled-services-audit.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/unbilled-services-audit.html</guid>
+			<pubDate>Wed, 09 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Revenue leakage</category>
+			<description>Unbilled services are care delivered but never charged. See how to audit OT, pharmacy, nursing and diagnostics against the bill, with an INR example.</description>
+		</item>
 		<item>
 			<title>AI in Revenue Cycle Management: How Hospitals Use It to Stop Leakage and Collect Faster</title>
 			<link>https://shuconmedai.com/blog/ai-revenue-cycle-management.html</link>
@@ -238,14 +246,6 @@
 			<pubDate>Mon, 12 Oct 2026 06:00:00 +0530</pubDate>
 			<category>Hospital finance</category>
 			<description>Bed occupancy rate = occupied bed days ÷ available bed days × 100. See a worked monthly example, which beds to count and how to read the result.</description>
-		</item>
-		<item>
-			<title>TPA Claim Rejection Reasons and How Hospitals Can Prevent Them</title>
-			<link>https://shuconmedai.com/blog/tpa-claim-rejection-reasons.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/tpa-claim-rejection-reasons.html</guid>
-			<pubDate>Fri, 09 Oct 2026 06:00:00 +0530</pubDate>
-			<category>Insurance &amp; claims</category>
-			<description>The common reasons TPAs and insurers reject hospital claims, from incomplete papers to bill mismatches, and stage-wise steps to prevent them.</description>
 		</item>
 	</channel>
 </rss>

@@ -235,6 +235,12 @@
 	</url>
 <!-- AUTO:SITEMAP:START -->
 	<url>
+		<loc>https://shuconmedai.com/blog/unbilled-services-audit.html</loc>
+		<lastmod>2026-12-09</lastmod>
+		<changefreq>monthly</changefreq>
+		<priority>0.7</priority>
+	</url>
+	<url>
 		<loc>https://shuconmedai.com/blog/ai-revenue-cycle-management.html</loc>
 		<lastmod>2026-12-08</lastmod>
 		<changefreq>monthly</changefreq>
