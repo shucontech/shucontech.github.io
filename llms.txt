@@ -49,6 +49,7 @@
 
 ## Guides
 <!-- AUTO:LLMS:START -->
+- [Human-in-the-Loop AI in Healthcare: Safe Automation Explained](https://shuconmedai.com/blog/human-in-the-loop-ai-healthcare.html): Human-in-the-loop AI in healthcare means people approve or override AI where safety matters. See approval levels, hospital examples and governance checks.
 - [Is ABDM Mandatory for Hospitals in India? Who Must Comply in 2026](https://shuconmedai.com/blog/is-abdm-mandatory-for-hospitals.html): Is ABDM mandatory for hospitals? See which hospitals regulators now require to run ABDM-compliant HMIS in 2026, and the steps to become compliant.
 - [Unbilled Services Audit: How to Find Missed Hospital Charges](https://shuconmedai.com/blog/unbilled-services-audit.html): Unbilled services are care delivered but never charged. See how to audit OT, pharmacy, nursing and diagnostics against the bill, with an INR example.
 - [AI in Revenue Cycle Management: How Hospitals Use It to Stop Leakage and Collect Faster](https://shuconmedai.com/blog/ai-revenue-cycle-management.html): How hospitals use AI in revenue cycle management: charge capture checks, claim readiness and follow-up, what to automate first and what to measure.

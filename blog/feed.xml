@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Wed, 09 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Thu, 10 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>Human-in-the-Loop AI in Healthcare: Safe Automation Explained</title>
+			<link>https://shuconmedai.com/blog/human-in-the-loop-ai-healthcare.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/human-in-the-loop-ai-healthcare.html</guid>
+			<pubDate>Thu, 10 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Healthcare AI</category>
+			<description>Human-in-the-loop AI in healthcare means people approve or override AI where safety matters. See approval levels, hospital examples and governance checks.</description>
+		</item>
 		<item>
 			<title>Is ABDM Mandatory for Hospitals in India? Who Must Comply in 2026</title>
 			<link>https://shuconmedai.com/blog/is-abdm-mandatory-for-hospitals.html</link>
@@ -238,14 +246,6 @@
 			<pubDate>Fri, 16 Oct 2026 06:00:00 +0530</pubDate>
 			<category>Hospital finance</category>
 			<description>OPD to IPD conversion rate formula with a worked example, indicative benchmarks and ethical ways to improve admission follow-up in hospitals.</description>
-		</item>
-		<item>
-			<title>Hospital Management System Modules: The Complete List for Hospitals and Nursing Homes</title>
-			<link>https://shuconmedai.com/blog/hospital-management-system-modules.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/hospital-management-system-modules.html</guid>
-			<pubDate>Wed, 14 Oct 2026 06:00:00 +0530</pubDate>
-			<category>Hospital software</category>
-			<description>The complete list of hospital management system modules: OPD, IPD, billing, pharmacy, lab, inventory, TPA and MIS, and which to roll out first.</description>
 		</item>
 	</channel>
 </rss>
