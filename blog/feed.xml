@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Thu, 10 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>HMS Implementation Plan: Timeline, Steps and Common Mistakes</title>
+			<link>https://shuconmedai.com/blog/hms-implementation-plan.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/hms-implementation-plan.html</guid>
+			<pubDate>Fri, 11 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Hospital software</category>
+			<description>A hospital management system implementation plan: phases and indicative timelines, data migration, training, go-live checklist and mistakes to avoid.</description>
+		</item>
 		<item>
 			<title>Human-in-the-Loop AI in Healthcare: Safe Automation Explained</title>
 			<link>https://shuconmedai.com/blog/human-in-the-loop-ai-healthcare.html</link>
@@ -238,14 +246,6 @@
 			<pubDate>Mon, 19 Oct 2026 06:00:00 +0530</pubDate>
 			<category>Healthcare AI</category>
 			<description>AI agents in healthcare explained: how they work, the main types, 15 hospital use cases, India rules, risks and a 90-day plan to deploy one safely.</description>
-		</item>
-		<item>
-			<title>OPD to IPD Conversion Ratio: Formula, Benchmarks and How to Improve It</title>
-			<link>https://shuconmedai.com/blog/opd-to-ipd-conversion-ratio.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/opd-to-ipd-conversion-ratio.html</guid>
-			<pubDate>Fri, 16 Oct 2026 06:00:00 +0530</pubDate>
-			<category>Hospital finance</category>
-			<description>OPD to IPD conversion rate formula with a worked example, indicative benchmarks and ethical ways to improve admission follow-up in hospitals.</description>
 		</item>
 	</channel>
 </rss>
