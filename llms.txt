@@ -49,6 +49,7 @@
 
 ## Guides
 <!-- AUTO:LLMS:START -->
+- [How to Reduce Appointment No-Shows in Hospitals and Clinics](https://shuconmedai.com/blog/reduce-appointment-no-shows.html): How to reduce patient no-shows in hospital OPDs: the no-show rate formula, a three-touch reminder workflow and an INR example of what no-shows cost.
 - [Clean Claim Rate and Denial Rate: Formulas for Hospitals](https://shuconmedai.com/blog/clean-claim-rate-denial-rate.html): Clean claim rate and denial rate formulas for hospital TPA desks, with a worked example, the common causes of claim rework and steps to improve both.
 - [HMS Implementation Plan: Timeline, Steps and Common Mistakes](https://shuconmedai.com/blog/hms-implementation-plan.html): A hospital management system implementation plan: phases and indicative timelines, data migration, training, go-live checklist and mistakes to avoid.
 - [Human-in-the-Loop AI in Healthcare: Safe Automation Explained](https://shuconmedai.com/blog/human-in-the-loop-ai-healthcare.html): Human-in-the-loop AI in healthcare means people approve or override AI where safety matters. See approval levels, hospital examples and governance checks.

@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Mon, 14 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Wed, 16 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>How to Reduce Appointment No-Shows in Hospitals and Clinics</title>
+			<link>https://shuconmedai.com/blog/reduce-appointment-no-shows.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/reduce-appointment-no-shows.html</guid>
+			<pubDate>Wed, 16 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Patient experience</category>
+			<description>How to reduce patient no-shows in hospital OPDs: the no-show rate formula, a three-touch reminder workflow and an INR example of what no-shows cost.</description>
+		</item>
 		<item>
 			<title>Clean Claim Rate and Denial Rate: Formulas for Hospitals</title>
 			<link>https://shuconmedai.com/blog/clean-claim-rate-denial-rate.html</link>
@@ -238,14 +246,6 @@
 			<pubDate>Fri, 23 Oct 2026 06:00:00 +0530</pubDate>
 			<category>Insurance &amp; claims</category>
 			<description>The cashless claim process in hospitals, step by step: eligibility, pre-authorisation, approvals, discharge and claim submission, with TPA desk controls.</description>
-		</item>
-		<item>
-			<title>Hospital KPIs: 25 Metrics Every Hospital Administrator Should Track</title>
-			<link>https://shuconmedai.com/blog/hospital-kpis-list.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/hospital-kpis-list.html</guid>
-			<pubDate>Wed, 21 Oct 2026 06:00:00 +0530</pubDate>
-			<category>Hospital finance</category>
-			<description>25 hospital KPIs with owners: financial, bed utilisation, insurance claims, revenue leakage and patient flow metrics, plus how to build a KPI dashboard.</description>
 		</item>
 	</channel>
 </rss>
