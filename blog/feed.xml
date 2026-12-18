@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Wed, 16 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Fri, 18 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>Hospital Discount and Refund Controls: Stop Revenue Leakage</title>
+			<link>https://shuconmedai.com/blog/hospital-discount-refund-controls.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/hospital-discount-refund-controls.html</guid>
+			<pubDate>Fri, 18 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Revenue leakage</category>
+			<description>How to write a hospital discount policy: approval limits by percentage and rupee value, maker-checker refund controls, audit trails and an INR example.</description>
+		</item>
 		<item>
 			<title>How to Reduce Appointment No-Shows in Hospitals and Clinics</title>
 			<link>https://shuconmedai.com/blog/reduce-appointment-no-shows.html</link>
@@ -238,14 +246,6 @@
 			<pubDate>Mon, 26 Oct 2026 06:00:00 +0530</pubDate>
 			<category>Revenue leakage</category>
 			<description>Charge capture means every billable service reaches the final bill. See why services go unbilled, a worked INR example and the controls that fix it.</description>
-		</item>
-		<item>
-			<title>Cashless Claim Process in Hospitals: Step-by-Step Guide</title>
-			<link>https://shuconmedai.com/blog/cashless-claim-process-hospital.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/cashless-claim-process-hospital.html</guid>
-			<pubDate>Fri, 23 Oct 2026 06:00:00 +0530</pubDate>
-			<category>Insurance &amp; claims</category>
-			<description>The cashless claim process in hospitals, step by step: eligibility, pre-authorisation, approvals, discharge and claim submission, with TPA desk controls.</description>
 		</item>
 	</channel>
 </rss>
