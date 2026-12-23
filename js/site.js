@@ -99,7 +99,20 @@
 
 
   /* WhatsApp: floating button + one-time CEO modal after 15s */
-  var WA_URL = 'https://wa.me/918755504999?text=' + encodeURIComponent('Hi Saksham, I found Shucon MedAI and would like to discuss AI agents for our hospital.');
+  /* The first match sets the pre-filled message and the prompt, so a chat opens on the topic the visitor was reading. */
+  var WA_TOPICS = [
+    [/\/hi\//, 'नमस्ते, मैंने Shucon MedAI की वेबसाइट देखी। कृपया बताएँ कि हमारे अस्पताल को ABDM और आयुष्मान के लिए क्या चाहिए।', 'आपके अस्पताल में ABDM के लिए क्या बाकी है? WhatsApp पर पूछें।'],
+    [/ayushman-abdm-madhya-pradesh/, 'Hi Saksham, we are an Ayushman hospital in Madhya Pradesh. Please check what we need for the ABDM HMIS deadline.', 'Not sure what your hospital needs for the ABDM deadline? Message me and I&rsquo;ll check.'],
+    [/ayushman-abdm-uttarakhand/, 'Hi Saksham, we are an Ayushman hospital in Uttarakhand. Please check if our ABDM setup is complete.', 'Not sure if your ABDM setup is complete? Message me and I&rsquo;ll check.'],
+    [/add-abdm-to-existing-software/, 'Hi Saksham, we already have hospital software but it is not ABDM compliant. Please help us understand our options.', 'Tell me which software you use today and I&rsquo;ll explain your ABDM options.'],
+    [/nhcx/, 'Hi Saksham, I would like to understand NHCX and what our hospital should do now.', 'Questions about NHCX? Message me and I&rsquo;ll explain what applies to your hospital.'],
+    [/revenue-leakage|billing|pharmacy/, 'Hi Saksham, I would like to find out where our hospital is losing revenue.', 'Want to know where your hospital may be losing revenue? Message me.'],
+    [/insurance-claims/, 'Hi Saksham, I would like to discuss insurance and Ayushman claims for our hospital.', 'Trouble with claims? Message me and I&rsquo;ll help you find where to start.'],
+    [/^\/(index\.html)?$|abdm/, 'Hi Saksham, please check if our hospital is ready for the ABDM and Ayushman requirements.', 'Not sure what your hospital needs for ABDM and Ayushman? Message me and I&rsquo;ll check.']
+  ];
+  var waTopic = WA_TOPICS.filter(function (t) { return t[0].test(path); })[0] ||
+    [null, 'Hi Saksham, I found Shucon MedAI and would like to discuss software for our hospital.', 'Looking at software for your hospital? Message me and I&rsquo;ll help you find the right place to start.'];
+  var WA_URL = 'https://wa.me/918755504999?text=' + encodeURIComponent(waTopic[1]);
   var waIcon = '<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z"/></svg>';
   var waFab = document.createElement('a');
   waFab.className = 'wa-fab';
@@ -108,7 +121,7 @@
   waFab.rel = 'noopener';
   waFab.setAttribute('aria-label', 'Contact the CEO on WhatsApp');
   waFab.innerHTML = waIcon + '<span class="wa-fab-label">Contact CEO on WhatsApp</span>';
-  waFab.addEventListener('click', function () { window.trackShuconEvent('whatsapp_clicked', { source: 'fab' }); });
+  waFab.addEventListener('click', function () { window.trackShuconEvent('whatsapp_clicked', { source: 'fab', page_path: path }); });
   document.body.appendChild(waFab);
 
   /* A corner card, not a modal: it never covers what the visitor came to read, and it only
@@ -135,7 +148,7 @@
         '<button type="button" class="wa-prompt-close" aria-label="Dismiss">&times;</button>' +
         '<div class="wa-prompt-head"><img class="wa-prompt-photo" src="' + root + 'images/saksham-gupta-linkedin.jpg" alt="" width="48" height="48">' +
         '<div class="wa-prompt-who"><strong>Saksham Gupta</strong><span>CEO &middot; Ex-Microsoft, core AI Copilot team</span></div></div>' +
-        '<p>Exploring AI agents for your hospital? Message me on WhatsApp and I&rsquo;ll help you find the right place to start.</p>' +
+        '<p>' + waTopic[2] + '</p>' +
         '<a class="wa-prompt-cta" href="' + WA_URL + '" target="_blank" rel="noopener">' + waIcon + 'Chat on WhatsApp</a>';
       document.body.appendChild(box);
       window.requestAnimationFrame(function () { box.classList.add('show'); });
@@ -148,7 +161,7 @@
       };
       box.querySelector('.wa-prompt-close').addEventListener('click', close);
       box.querySelector('.wa-prompt-cta').addEventListener('click', function () {
-        window.trackShuconEvent('whatsapp_clicked', { source: 'prompt' });
+        window.trackShuconEvent('whatsapp_clicked', { source: 'prompt', page_path: path });
         close();
       });
       document.addEventListener('keydown', function onKey(e) {
@@ -185,8 +198,9 @@
   window.requestAnimationFrame(onScroll);
 
   /* Lead forms */
-  var CHIPS = ['Revenue leakage', 'Insurance claims', 'Patient calls', 'Stakeholder actions', 'HMS platform', 'Diagnostics', 'Custom agent'];
+  var CHIPS = ['ABDM / Ayushman', 'Revenue leakage', 'Insurance claims', 'Patient calls', 'Stakeholder actions', 'HMS platform', 'Diagnostics', 'Custom agent'];
   var PAGE_INTEREST = [
+    [/abdm|nhcx/, 'ABDM / Ayushman'],
     [/revenue-leakage|billing-leakage|pharmacy|case-study|hospital-ai|operations-ai/, 'Revenue leakage'],
     [/insurance-claims/, 'Insurance claims'],
     [/patient-engagement/, 'Patient calls'],
@@ -229,7 +243,7 @@
     return '<div class="lead-success" role="status">' +
       '<div class="tick" aria-hidden="true">&#10003;</div>' +
       '<h3>Request received</h3>' +
-      '<p>We will reply within one business day with times for a 30-minute discovery call. While you wait:</p>' +
+      '<p>We will call you within one business day. While you wait:</p>' +
       '<div class="next-links">' +
       '<a href="' + link(root + 'hospital-revenue-leakage-checklist/') + '">Run the 25-point revenue leakage audit</a>' +
       '<a href="' + link(root + 'ai-agents/') + '">Compare all agent suites</a>' +
@@ -256,6 +270,11 @@
       parts.push('Page: ' + path);
       data.set('message', parts.join('\n'));
       if (!data.get('phone')) data.set('phone', '-');
+      // Email is optional. The endpoint has always received a valid address, so send ours and say so.
+      if (!data.get('email')) {
+        data.set('email', 'saksham@shucontech.in');
+        data.set('message', data.get('message') + '\nVisitor gave no email. Reply by phone.');
+      }
 
       submit.textContent = 'Sending...';
       submit.disabled = true;
@@ -291,18 +310,18 @@
     modal.setAttribute('aria-labelledby', 'demoModalTitle');
     modal.innerHTML =
       '<div class="demo-modal-inner form-card">' +
-      '<div class="demo-modal-head"><div><h3 id="demoModalTitle">Book an agent discovery call</h3>' +
-      '<p class="fsub">30 minutes with our team. We map one workflow and show how an agent would run it.</p></div>' +
+      '<div class="demo-modal-head"><div><h3 id="demoModalTitle">Request a call</h3>' +
+      '<p class="fsub">Tell us about your hospital and we will call you back within one business day.</p></div>' +
       '<button type="button" class="demo-close" aria-label="Close">&times;</button></div>' +
       '<div class="form-alert" aria-live="polite"></div>' +
       '<form id="modal-form" data-lead-form novalidate>' +
       '<div class="frow"><div class="fg"><label for="m-name">Full name *</label><input id="m-name" name="fullName" autocomplete="name" required></div>' +
-      '<div class="fg"><label for="m-email">Work email *</label><input id="m-email" type="email" name="email" autocomplete="email" required></div></div>' +
-      '<div class="frow"><div class="fg"><label for="m-org">Organization *</label><input id="m-org" name="hospitalName" autocomplete="organization" required></div>' +
-      '<div class="fg"><label for="m-phone">Phone <span class="optional">(optional)</span></label><input id="m-phone" type="tel" name="phone" autocomplete="tel"></div></div>' +
-      '<div class="fg"><label>What would you like to automate?</label><div class="chip-group" role="group" aria-label="Workflows"></div></div>' +
-      '<div class="fg"><label for="m-msg">Anything else? <span class="optional">(optional)</span></label><textarea id="m-msg" name="message" rows="2" placeholder="Team, systems or current bottleneck"></textarea></div>' +
-      '<button type="submit" class="btn btn-primary">Request discovery call</button>' +
+      '<div class="fg"><label for="m-email">Email <span class="optional">(optional)</span></label><input id="m-email" type="email" name="email" autocomplete="email"></div></div>' +
+      '<div class="frow"><div class="fg"><label for="m-org">Hospital *</label><input id="m-org" name="hospitalName" autocomplete="organization" required></div>' +
+      '<div class="fg"><label for="m-phone">Phone or WhatsApp *</label><input id="m-phone" type="tel" name="phone" autocomplete="tel" inputmode="tel" pattern="[0-9+][0-9 +]{9,19}" title="Enter a phone number with at least 10 digits" required></div></div>' +
+      '<div class="fg"><label>What do you need help with?</label><div class="chip-group" role="group" aria-label="Workflows"></div></div>' +
+      '<div class="fg"><label for="m-msg">Anything else? <span class="optional">(optional)</span></label><textarea id="m-msg" name="message" rows="2" placeholder="City, number of beds, current software"></textarea></div>' +
+      '<button type="submit" class="btn btn-primary">Request a call</button>' +
       '<div class="demo-assure"><span>Reply within 1 business day</span><span>No obligation</span><span><a href="' + link(root + 'privacy-policy/') + '">Your data stays private</a></span></div>' +
       '</form></div>';
     document.body.appendChild(modal);
@@ -316,7 +335,7 @@
     var form = modal.querySelector('form');
     var title = modal.querySelector('#demoModalTitle');
     var text = trigger ? trigger.textContent.trim() : '';
-    title.textContent = /^(book|discuss|request|talk)/i.test(text) && text.length > 12 ? text : 'Book an agent discovery call';
+    title.textContent = /^(book|discuss|request|talk)/i.test(text) && text.length > 12 ? text : 'Request a call';
     if (form) {
       var interest = trigger && trigger.dataset.interest || pageInterest();
       if (interest) selectChip(form, interest);

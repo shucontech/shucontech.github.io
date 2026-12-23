@@ -23,6 +23,10 @@
 - [AI for hospitals in the UAE](https://shuconmedai.com/uae-hospital-ai/)
 - [ABDM-compliant HMIS software](https://shuconmedai.com/abdm-compliant-hms/): Shucon's hospital management system, ABDM compliant across M1, M2 and M3 and WASA compliant, for hospitals, medical colleges, scheme-empanelled hospitals and diagnostic centres.
 - [ABDM compliance for hospitals](https://shuconmedai.com/abdm-compliance/): what ABDM compliance means, who has to comply in 2026 (NMC medical colleges, scheme-empanelled hospitals in some states), HFR, HPR and ABHA requirements and a 7-step checklist.
+- [Ayushman hospitals in Madhya Pradesh](https://shuconmedai.com/ayushman-abdm-madhya-pradesh/): reported ABDM HMIS and NHCX dates and next steps. [Hindi](https://shuconmedai.com/hi/ayushman-abdm-madhya-pradesh/).
+- [Ayushman hospitals in Uttarakhand](https://shuconmedai.com/ayushman-abdm-uttarakhand/): reported ABDM requirements and a self-check. [Hindi](https://shuconmedai.com/hi/ayushman-abdm-uttarakhand/).
+- [Add ABDM to existing hospital software](https://shuconmedai.com/add-abdm-to-existing-software/): three routes and the questions to ask.
+- [NHCX for hospitals](https://shuconmedai.com/nhcx-for-hospitals/): what NHCX is, vendor questions and Shucon's current status (in testing, not live).
 - [ABDM milestones M1, M2 and M3 explained](https://shuconmedai.com/abdm-milestones/): ABHA, HIP, HIU, consent manager, WASA and how software becomes ABDM certified.
 - [What is HMIS? Full form and modules](https://shuconmedai.com/hmis/): Hospital Management Information System explained, HMIS for clinics, HMIS and LIMS.
 - [What is PACS? Full form in radiology](https://shuconmedai.com/pacs/): Picture Archiving and Communication System explained, PACS vs RIS, DICOM, choosing a PACS, and Shucon's PACS with integrated RIS, LIS and billing.
