@@ -493,4 +493,40 @@
 		<priority>0.7</priority>
 	</url>
 <!-- AUTO:SITEMAP:END -->
+	<url>
+		<loc>https://shuconmedai.com/ayushman-abdm-madhya-pradesh/</loc>
+		<lastmod>2026-12-23</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://shuconmedai.com/ayushman-abdm-uttarakhand/</loc>
+		<lastmod>2026-12-23</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://shuconmedai.com/add-abdm-to-existing-software/</loc>
+		<lastmod>2026-12-23</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://shuconmedai.com/nhcx-for-hospitals/</loc>
+		<lastmod>2026-12-23</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://shuconmedai.com/hi/ayushman-abdm-madhya-pradesh/</loc>
+		<lastmod>2026-12-23</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.9</priority>
+	</url>
+	<url>
+		<loc>https://shuconmedai.com/hi/ayushman-abdm-uttarakhand/</loc>
+		<lastmod>2026-12-23</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.9</priority>
+	</url>
 </urlset>
