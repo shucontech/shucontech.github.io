@@ -49,6 +49,7 @@
 
 ## Guides
 <!-- AUTO:LLMS:START -->
+- [Pharmacy Pilferage in Hospitals: Detection and Prevention](https://shuconmedai.com/blog/pharmacy-pilferage-prevention.html): How to detect and prevent pharmacy pilferage in hospitals: warning signs, variance checks, access controls and an INR example of the yearly loss.
 - [Hospital Discount and Refund Controls: Stop Revenue Leakage](https://shuconmedai.com/blog/hospital-discount-refund-controls.html): How to write a hospital discount policy: approval limits by percentage and rupee value, maker-checker refund controls, audit trails and an INR example.
 - [How to Reduce Appointment No-Shows in Hospitals and Clinics](https://shuconmedai.com/blog/reduce-appointment-no-shows.html): How to reduce patient no-shows in hospital OPDs: the no-show rate formula, a three-touch reminder workflow and an INR example of what no-shows cost.
 - [Clean Claim Rate and Denial Rate: Formulas for Hospitals](https://shuconmedai.com/blog/clean-claim-rate-denial-rate.html): Clean claim rate and denial rate formulas for hospital TPA desks, with a worked example, the common causes of claim rework and steps to improve both.

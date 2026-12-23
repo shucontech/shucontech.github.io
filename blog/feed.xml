@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Fri, 18 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Wed, 23 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>Pharmacy Pilferage in Hospitals: Detection and Prevention</title>
+			<link>https://shuconmedai.com/blog/pharmacy-pilferage-prevention.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/pharmacy-pilferage-prevention.html</guid>
+			<pubDate>Wed, 23 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Pharmacy &amp; inventory</category>
+			<description>How to detect and prevent pharmacy pilferage in hospitals: warning signs, variance checks, access controls and an INR example of the yearly loss.</description>
+		</item>
 		<item>
 			<title>Hospital Discount and Refund Controls: Stop Revenue Leakage</title>
 			<link>https://shuconmedai.com/blog/hospital-discount-refund-controls.html</link>
@@ -238,14 +246,6 @@
 			<pubDate>Wed, 28 Oct 2026 06:00:00 +0530</pubDate>
 			<category>Hospital software</category>
 			<description>How to choose hospital management software: map your workflows, make vendors demo real cases, compare the true cost and plan a phased rollout.</description>
-		</item>
-		<item>
-			<title>Charge Capture in Hospitals: Why Services Go Unbilled and How to Fix It</title>
-			<link>https://shuconmedai.com/blog/charge-capture-in-hospitals.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/charge-capture-in-hospitals.html</guid>
-			<pubDate>Mon, 26 Oct 2026 06:00:00 +0530</pubDate>
-			<category>Revenue leakage</category>
-			<description>Charge capture means every billable service reaches the final bill. See why services go unbilled, a worked INR example and the controls that fix it.</description>
 		</item>
 	</channel>
 </rss>
