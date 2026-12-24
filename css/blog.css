@@ -188,6 +188,18 @@
 .inline-tool .it-pitch { font-size: 15px; line-height: 1.5; color: var(--muted); }
 .inline-tool em { margin-top: 4px; font-size: 14.5px; font-style: normal; font-weight: 700; color: #6047ce; }
 
+/* Free ABDM check, shown on high-traffic guides and calculators */
+.abdm-offer {
+  margin: 34px 0; padding: 22px 24px; border: 1px solid var(--line);
+  border-left: 4px solid var(--accent-deep); border-radius: 0 14px 14px 0; background: var(--paper);
+}
+.wrap > .abdm-offer { margin: 0; }
+.abdm-offer .it-tag { display: block; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-deep); }
+.abdm-offer b { display: block; margin: 4px 0; font-size: 20px; line-height: 1.3; color: var(--ink-2); }
+.abdm-offer p { margin: 0 0 14px; font-size: 15.5px; line-height: 1.5; color: var(--muted); }
+.abdm-offer .ao-links { margin: 14px 0 0; font-size: 14.5px; }
+.abdm-offer .ao-links a { display: inline-block; padding: 4px 0; color: var(--accent-deep); font-weight: 600; text-decoration: underline; }
+
 /* Heading deep links */
 .prose h2 .h-anchor {
   margin-left: 8px; opacity: 0; color: var(--muted-2); font-size: .7em; font-weight: 600;
@@ -230,7 +242,7 @@
   .prose .takeaways li { font-size: 15.5px; }
   .article-meta { flex-wrap: wrap; row-gap: 4px; }
 }
-@media print { .article-rail, .share-row, .inline-tool { display: none !important; } }
+@media print { .article-rail, .share-row, .inline-tool, .abdm-offer { display: none !important; } }
 
 /* ---------- Blog hub: search and category filters ---------- */
 .blog-tools { display: grid; gap: 14px; margin: 0 0 30px; }
