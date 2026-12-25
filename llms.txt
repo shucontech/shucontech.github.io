@@ -53,6 +53,7 @@
 
 ## Guides
 <!-- AUTO:LLMS:START -->
+- [EMR vs EHR vs HMS: Differences Explained for Hospitals](https://shuconmedai.com/blog/emr-vs-ehr-vs-hms.html): EMR vs EHR vs HMS: what each means, how they differ and which one an Indian hospital actually needs, with a worked example and what to check before buying.
 - [Pharmacy Pilferage in Hospitals: Detection and Prevention](https://shuconmedai.com/blog/pharmacy-pilferage-prevention.html): How to detect and prevent pharmacy pilferage in hospitals: warning signs, variance checks, access controls and an INR example of the yearly loss.
 - [Hospital Discount and Refund Controls: Stop Revenue Leakage](https://shuconmedai.com/blog/hospital-discount-refund-controls.html): How to write a hospital discount policy: approval limits by percentage and rupee value, maker-checker refund controls, audit trails and an INR example.
 - [How to Reduce Appointment No-Shows in Hospitals and Clinics](https://shuconmedai.com/blog/reduce-appointment-no-shows.html): How to reduce patient no-shows in hospital OPDs: the no-show rate formula, a three-touch reminder workflow and an INR example of what no-shows cost.
