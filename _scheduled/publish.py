@@ -331,6 +331,34 @@ def insert_tool_promo(body, tool):
     return body[:starts[2]] + promo + body[starts[2]:]
 
 
+# High-traffic posts that carry the free ABDM check. The same block is pasted by hand into
+# the calculators, glossary, /hmis/ and the ARPOB post, which this script does not render.
+ABDM_OFFER_POSTS = {
+    'bed-occupancy-rate-formula', 'alos-average-length-of-stay', 'opd-to-ipd-conversion-ratio',
+    'bed-turnover-rate', 'hospital-billing-process', 'pre-authorization-cashless-hospitalisation',
+    'is-abdm-mandatory-for-hospitals',
+}
+
+
+def abdm_offer(prefix):
+    wa = ('https://wa.me/918755504999?text=Hi%20Saksham%2C%20please%20check%20if%20our%20hospital%20is%20ready'
+          '%20for%20the%20ABDM%20and%20Ayushman%20requirements.')
+    return ('<aside class="abdm-offer" aria-label="Free ABDM check for hospitals"><span class="it-tag">For Ayushman hospitals</span>'
+            '<b>Is your hospital ABDM-ready?</b>'
+            '<p>Tell us which software you use today. We will reply with what is missing, free of charge.</p>'
+            f'<a class="btn btn-primary" data-event="abdm_check_clicked" href="{wa}" target="_blank" rel="noopener">Get a free check on WhatsApp</a>'
+            f'<p class="ao-links">State guides: <a href="{prefix}ayushman-abdm-uttarakhand/">Uttarakhand</a> &middot; '
+            f'<a href="{prefix}ayushman-abdm-madhya-pradesh/">Madhya Pradesh</a></p></aside>\n')
+
+
+def insert_abdm_offer(body, prefix='../'):
+    """Place the ABDM check before the second section, after the reader has their answer."""
+    starts = [m.start() for m in re.finditer(r'<h2[ >]', body)]
+    if len(starts) < 2:
+        return body
+    return body[:starts[1]] + abdm_offer(prefix) + body[starts[1]:]
+
+
 def jsonld(obj):
     return '<script type="application/ld+json">\n' + json.dumps(obj, ensure_ascii=False, indent=2) + '\n</script>'
 
@@ -369,6 +397,8 @@ def render(p, live_posts, live_slugs, template, today):
     body, toc = add_heading_ids(resolve_links(p['body'], live_slugs))
     tool = tool_for(p)
     body = insert_tool_promo(body, tool)
+    if p['slug'] in ABDM_OFFER_POSTS:
+        body = insert_abdm_offer(body)
     # Topic cluster: every post links up to its category's pillar guide; the pillar lists the cluster.
     pil = pillar_of(p, live_posts)
     series_note = series = ''
