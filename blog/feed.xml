@@ -6,7 +6,15 @@
 		<atom:link href="https://shuconmedai.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
 		<description>Guides on hospital revenue leakage, insurance claims, hospital KPIs and healthcare AI for hospital leaders.</description>
 		<language>en-IN</language>
-		<lastBuildDate>Fri, 25 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<lastBuildDate>Mon, 28 Dec 2026 06:00:00 +0530</lastBuildDate>
+		<item>
+			<title>Payer Mix in Hospitals: What It Is and How It Affects Revenue</title>
+			<link>https://shuconmedai.com/blog/payer-mix-hospital.html</link>
+			<guid isPermaLink="true">https://shuconmedai.com/blog/payer-mix-hospital.html</guid>
+			<pubDate>Mon, 28 Dec 2026 06:00:00 +0530</pubDate>
+			<category>Hospital finance</category>
+			<description>Payer mix is the share of hospital revenue from cash, insurance, corporate and scheme patients. See the formula, an INR example and what to act on.</description>
+		</item>
 		<item>
 			<title>EMR vs EHR vs HMS: Differences Explained for Hospitals</title>
 			<link>https://shuconmedai.com/blog/emr-vs-ehr-vs-hms.html</link>
@@ -238,14 +246,6 @@
 			<pubDate>Mon, 02 Nov 2026 06:00:00 +0530</pubDate>
 			<category>Healthcare AI</category>
 			<description>How AI voice agents handle hospital reminders, no-show recovery and discharge follow-up calls, with the benefits, risks and a safe way to roll one out.</description>
-		</item>
-		<item>
-			<title>Bed Turnover Rate: Formula, Interval and What It Tells You</title>
-			<link>https://shuconmedai.com/blog/bed-turnover-rate.html</link>
-			<guid isPermaLink="true">https://shuconmedai.com/blog/bed-turnover-rate.html</guid>
-			<pubDate>Fri, 30 Oct 2026 06:00:00 +0530</pubDate>
-			<category>Hospital finance</category>
-			<description>Bed turnover rate = discharges ÷ available beds. Learn the formula, the bed turnover interval, a worked example and what the rate indicates.</description>
 		</item>
 	</channel>
 </rss>
