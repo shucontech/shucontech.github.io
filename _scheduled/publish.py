@@ -363,13 +363,19 @@ def jsonld(obj):
     return '<script type="application/ld+json">\n' + json.dumps(obj, ensure_ascii=False, indent=2) + '\n</script>'
 
 
+def og_image(p):
+    """Preview image for the post's category; the general one if the category has none yet."""
+    name = 'og/blog-' + re.sub(r'[^a-z0-9]+', '-', p['category'].lower()).strip('-') + '.jpg'
+    return SITE + '/images/' + (name if os.path.exists(os.path.join(ROOT, 'images', name)) else 'og-shucon-medai.jpg')
+
+
 def render(p, live_posts, live_slugs, template, today):
     url = f'{SITE}/blog/{p["slug"]}.html'
     prod_path, prod_label, cta_h, cta_p = PRODUCTS[p['product']]
     posting = {
         "@context": "https://schema.org", "@type": "BlogPosting",
         "headline": p['h1'], "description": p['description'],
-        "image": SITE + "/images/og-shucon-medai.jpg",
+        "image": og_image(p),
         "datePublished": p['date'], "dateModified": p.get('modified', p['date']),
         "inLanguage": "en-IN", "articleSection": p['category'],
         "keywords": ', '.join(p['keywords']), "wordCount": p['words'],
@@ -427,6 +433,7 @@ def render(p, live_posts, live_slugs, template, today):
     vals = {
         'TAKEAWAYS': takeaways_html(p.get('takeaways')), 'TOC': toc_html(toc), 'RAIL_CARD': rail_card, 'UPDATED': updated,
         'SERIES_NOTE': series_note, 'SERIES': series,
+        'OG_IMAGE': og_image(p),
         'TITLE': esc(p['title']), 'DESCRIPTION': esc(p['description']),
         'KEYWORDS': esc(', '.join(p['keywords'])), 'URL': url, 'DATE': p['date'],
         'MODIFIED': p.get('modified', p['date']), 'CATEGORY': esc(p['category']),

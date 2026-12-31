@@ -1,0 +1,12 @@
+Stock photos and videos from Pexels, used under the Pexels licence (https://www.pexels.com/license/).
+Do not suggest that the people or hospitals shown are customers or endorse Shucon.
+
+theatre*            https://www.pexels.com/photo/professional-eye-surgery-in-new-delhi-hospital-31000573/
+ward-corridor*      https://www.pexels.com/photo/healthcare-professionals-in-hospital-corridor-31499386/
+pharmacy            https://www.pexels.com/photo/pharmacist-in-front-of-shelves-with-medicines-14797855/
+lab-analyser        https://www.pexels.com/photo/man-technology-white-zoom-9574519/
+lab-computer        https://www.pexels.com/photo/man-woman-technology-computer-9574343/
+front-desk          https://www.pexels.com/photo/a-medical-staff-in-a-clinic-7108317/
+lab-tubes (video)   https://www.pexels.com/video/blood-collection-tubes-being-checked-6290543/
+lab-microscope (video) https://www.pexels.com/video/lab-laboratory-medical-medicine-4121129/
+hero*.mp4           made from theatre, lab-tubes, https://www.pexels.com/video/male-laboratory-worker-using-a-microscope-6130233/ and ward-corridor
