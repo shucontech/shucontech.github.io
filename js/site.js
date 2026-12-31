@@ -612,17 +612,28 @@
   /* Looping clips: play only while on screen, with a pause button. Never autoplay for reduced motion. */
   document.querySelectorAll('video[data-loop]').forEach(function (v) {
     var btn = v.parentNode.querySelector('.loop-btn');
-    var stopped = !!reduceMotion;
+    var saveData = navigator.connection && navigator.connection.saveData;
+    var stopped = !!(reduceMotion || saveData);
+    function load() {
+      if (v.src) return;
+      var tall = v.getAttribute('data-src-tall');
+      v.src = tall && window.innerWidth <= 800 ? tall : v.getAttribute('data-src');
+    }
+    v.addEventListener('playing', function () { v.classList.add('on'); });
     function label() { btn.textContent = v.paused ? 'Play' : 'Pause'; btn.setAttribute('aria-label', (v.paused ? 'Play' : 'Pause') + ' video'); }
-    function play() { var p = v.play(); if (p && p.catch) p.catch(label); }
+    function play() { load(); var p = v.play(); if (p && p.catch) p.catch(label); }
     v.addEventListener('play', label);
     v.addEventListener('pause', label);
     btn.addEventListener('click', function () { stopped = !v.paused; if (stopped) v.pause(); else play(); });
     label();
-    if ('IntersectionObserver' in window) {
+    /* Wait for the page itself to finish loading before fetching video */
+    function watch() {
       new IntersectionObserver(function (es) {
         if (!es[es.length - 1].isIntersecting) v.pause(); else if (!stopped) play();
-      }, { threshold: 0.35 }).observe(v);
+      }, { threshold: 0.2 }).observe(v);
+    }
+    if ('IntersectionObserver' in window) {
+      if (document.readyState === 'complete') watch(); else window.addEventListener('load', watch);
     }
   });
 }());

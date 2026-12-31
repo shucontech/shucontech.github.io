@@ -9,3 +9,5 @@ lab-computer        https://www.pexels.com/photo/man-woman-technology-computer-9
 front-desk          https://www.pexels.com/photo/a-medical-staff-in-a-clinic-7108317/
 lab-tubes (video)   https://www.pexels.com/video/blood-collection-tubes-being-checked-6290543/
 lab-microscope (video) https://www.pexels.com/video/lab-laboratory-medical-medicine-4121129/
+pharmacy-counter*   https://www.pexels.com/photo/pharmacist-at-counter-14797864/
+hero*.mp4           made from theatre, lab-tubes, https://www.pexels.com/video/male-laboratory-worker-using-a-microscope-6130233/ and ward-corridor
