@@ -731,3 +731,13 @@ input:not([type="range"]):not([type="checkbox"]):not([type="radio"]), select, te
 @media (max-height: 520px) { .wa-fab-label { display: none; } }
 @media (max-width: 800px) { .scene { min-height: 320px; } }
 .wa-prompt-close { color: #3b4452; }
+
+/* Offices, customer line and the all-states page */
+.footer-office { font-size: 13.5px; }
+.proof-band a.proof-link { font-size: 14.5px; font-weight: 600; color: var(--accent); white-space: nowrap; }
+.state-jump { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 22px 0 24px; }
+.state-jump a { padding: 5px 0; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; }
+.state-rule { margin: 0 0 28px; padding-left: 16px; border-left: 3px solid var(--brand); max-width: 80ch; }
+.state-card { scroll-margin-top: 90px; }
+.state-card p + p { margin-top: 8px; }
+.state-card:target { border-color: var(--brand); }

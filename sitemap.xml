@@ -3,7 +3,7 @@
 		xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 	<url>
 		<loc>https://shuconmedai.com/</loc>
-		<lastmod>2026-11-11</lastmod>
+		<lastmod>2026-12-31</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>1.0</priority>
 		<image:image>
@@ -43,7 +43,7 @@
 	</url>
 	<url>
 		<loc>https://shuconmedai.com/platform/hospital-management-system/</loc>
-		<lastmod>2026-11-11</lastmod>
+		<lastmod>2026-12-31</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.9</priority>
 	</url>
@@ -169,7 +169,7 @@
 	</url>
 	<url>
 		<loc>https://shuconmedai.com/abdm-compliant-hms/</loc>
-		<lastmod>2026-12-09</lastmod>
+		<lastmod>2026-12-31</lastmod>
 		<changefreq>monthly</changefreq>
 		<priority>0.9</priority>
 	</url>
@@ -507,7 +507,7 @@
 	</url>
 	<url>
 		<loc>https://shuconmedai.com/ayushman-abdm-uttarakhand/</loc>
-		<lastmod>2026-12-23</lastmod>
+		<lastmod>2026-12-31</lastmod>
 		<changefreq>weekly</changefreq>
 		<priority>0.9</priority>
 	</url>
@@ -531,39 +531,9 @@
 	</url>
 	<url>
 		<loc>https://shuconmedai.com/hi/ayushman-abdm-uttarakhand/</loc>
-		<lastmod>2026-12-23</lastmod>
+		<lastmod>2026-12-31</lastmod>
 		<changefreq>weekly</changefreq>
 		<priority>0.9</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-andaman-and-nicobar-islands/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-andhra-pradesh/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-arunachal-pradesh/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-assam/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-bihar/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
 	</url>
 	<url>
 		<loc>https://shuconmedai.com/ayushman-abdm-by-state/</loc>
@@ -572,115 +542,7 @@
 		<priority>0.9</priority>
 	</url>
 	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-chandigarh/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-chhattisgarh/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-dadra-and-nagar-haveli-and-daman-and-diu/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-delhi/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-goa/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-gujarat/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-haryana/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-himachal-pradesh/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-jammu-and-kashmir/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
 		<loc>https://shuconmedai.com/ayushman-abdm-jharkhand/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-karnataka/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-kerala/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-ladakh/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-lakshadweep/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-maharashtra/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-manipur/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-meghalaya/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-mizoram/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-nagaland/</loc>
 		<lastmod>2026-12-31</lastmod>
 		<changefreq>weekly</changefreq>
 		<priority>0.8</priority>
@@ -692,55 +554,7 @@
 		<priority>0.8</priority>
 	</url>
 	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-puducherry/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-punjab/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-rajasthan/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-sikkim/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-tamil-nadu/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-telangana/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-tripura/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
 		<loc>https://shuconmedai.com/ayushman-abdm-uttar-pradesh/</loc>
-		<lastmod>2026-12-31</lastmod>
-		<changefreq>weekly</changefreq>
-		<priority>0.8</priority>
-	</url>
-	<url>
-		<loc>https://shuconmedai.com/ayushman-abdm-west-bengal/</loc>
 		<lastmod>2026-12-31</lastmod>
 		<changefreq>weekly</changefreq>
 		<priority>0.8</priority>
