@@ -1,7 +1,7 @@
 /* Commercial SEO pages, extends Shucon MedAI's existing design system. */
 .commercial-hero {
   position: relative; overflow: hidden; color: #eaf0fb;
-  background: radial-gradient(900px 440px at 85% -10%, rgba(37,99,235,.3), transparent 62%), linear-gradient(155deg,#0a1226,#0b1a3a 58%,#0a1428);
+  background: radial-gradient(900px 440px at 85% -10%, rgba(28, 74, 148,.3), transparent 62%), linear-gradient(155deg,#0a1226,#0b1a3a 58%,#0a1428);
   padding: 88px 0 80px;
 }
 .commercial-hero::after { content:""; position:absolute; inset:0; pointer-events:none; opacity:.35; background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px); background-size:46px 46px; mask-image:linear-gradient(to right,transparent,#000); }

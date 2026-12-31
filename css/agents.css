@@ -1,6 +1,6 @@
 /* Shucon MedAI agent platform */
 :root {
-  --agent-violet: #7c5cff;
+  --agent-violet: #1c4a94;
   --agent-cyan: #47d7e8;
   --agent-green: #40d6a0;
   --agent-ink: #070b17;
@@ -30,7 +30,7 @@
   overflow: hidden;
   color: #fff;
   background:
-    radial-gradient(900px 560px at 84% 12%, rgba(124, 92, 255, .28), transparent 64%),
+    radial-gradient(900px 560px at 84% 12%, rgba(28, 74, 148, .28), transparent 64%),
     radial-gradient(700px 500px at 12% 78%, rgba(71, 215, 232, .12), transparent 67%),
     #070b17;
 }
@@ -131,7 +131,7 @@
   inset: -50px;
   content: "";
   border-radius: 50%;
-  background: rgba(124, 92, 255, .18);
+  background: rgba(28, 74, 148, .18);
   filter: blur(65px);
 }
 .console-top {
@@ -177,8 +177,8 @@
   height: 42px;
   place-items: center;
   border-radius: 12px;
-  color: #dcd7ff;
-  background: rgba(124, 92, 255, .18);
+  color: #c9d8ee;
+  background: rgba(28, 74, 148, .18);
   font-size: 17px;
   font-weight: 800;
 }
@@ -271,7 +271,7 @@
 }
 .suite-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(124, 92, 255, .25);
+  border-color: rgba(28, 74, 148, .25);
   box-shadow: 0 24px 50px rgba(15, 26, 48, .11);
 }
 .suite-card.wide { grid-column: span 8; }
@@ -283,7 +283,7 @@
   height: 230px;
   border-radius: 50%;
   content: "";
-  background: rgba(124, 92, 255, .07);
+  background: rgba(28, 74, 148, .07);
   filter: blur(3px);
 }
 .suite-card:nth-child(2)::after,
@@ -297,8 +297,8 @@
   place-items: center;
   margin-bottom: 28px;
   border-radius: 14px;
-  color: #6548dd;
-  background: #ece8ff;
+  color: #1c4a94;
+  background: #eef2f8;
   font-size: 19px;
   font-weight: 800;
 }
@@ -321,7 +321,7 @@
   align-items: center;
   gap: 7px;
   margin-top: auto;
-  color: #5e43d0;
+  color: #1c4a94;
   font-size: 13.5px;
   font-weight: 800;
 }
@@ -344,7 +344,7 @@
 }
 .workflow-step .step-num {
   display: block;
-  color: #7764d7;
+  color: #1c4a94;
   font-size: 60px;
   font-weight: 800;
   letter-spacing: -.06em;
@@ -383,8 +383,8 @@
   height: 44px;
   place-items: center;
   border-radius: 13px;
-  color: #5f48cf;
-  background: #eae7fb;
+  color: #1c4a94;
+  background: #eef2f8;
   font-style: normal;
   font-weight: 800;
 }
@@ -477,7 +477,7 @@
   background: #fff;
 }
 .resource-card small {
-  color: #6248d1;
+  color: #1c4a94;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: .1em;
@@ -500,7 +500,7 @@
 .why-card span {
   display: block;
   margin-bottom: 28px;
-  color: #735adb;
+  color: #1c4a94;
   font-size: 12px;
   font-weight: 800;
   letter-spacing: .1em;
@@ -539,7 +539,7 @@
   margin-bottom: 48px;
   border-radius: 50%;
   color: #fff;
-  background: #6548d5;
+  background: #1c4a94;
   font-size: 12px;
   font-style: normal;
   font-weight: 800;
@@ -564,7 +564,7 @@
   border-radius: 28px;
   color: #fff;
   background:
-    radial-gradient(600px 360px at 10% 30%, rgba(124, 92, 255, .28), transparent 70%),
+    radial-gradient(600px 360px at 10% 30%, rgba(28, 74, 148, .28), transparent 70%),
     #080d1b;
 }
 .founder-identity {
@@ -583,7 +583,7 @@
   place-items: center;
   border: 1px solid rgba(255, 255, 255, .16);
   border-radius: 28px;
-  color: #dcd5ff;
+  color: #c9d8ee;
   background: rgba(255, 255, 255, .06);
   font-size: 42px;
   font-weight: 800;
@@ -601,7 +601,7 @@
   padding: 4px;
   border-radius: 50%;
   background: linear-gradient(140deg, #8b7bff, #4fd1c5);
-  box-shadow: 0 0 0 8px rgba(124, 92, 255, .12), 0 24px 60px rgba(79, 209, 197, .18);
+  box-shadow: 0 0 0 8px rgba(28, 74, 148, .12), 0 24px 60px rgba(79, 209, 197, .18);
   object-fit: cover;
   object-position: center 18%;
 }
@@ -677,7 +677,7 @@
 .profile-fact small {
   display: block;
   margin-bottom: 8px;
-  color: #6952cf;
+  color: #1c4a94;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: .09em;
@@ -781,7 +781,7 @@
   padding: 96px 0 84px;
   color: #fff;
   background:
-    radial-gradient(800px 420px at 82% 0%, rgba(124, 92, 255, .24), transparent 66%),
+    radial-gradient(800px 420px at 82% 0%, rgba(28, 74, 148, .24), transparent 66%),
     #070b17;
 }
 .landing-hero .breadcrumbs { color: #8290ae; }
@@ -877,8 +877,8 @@
   height: 36px;
   place-items: center;
   border-radius: 10px;
-  color: #6047ce;
-  background: #ebe8fb;
+  color: #1c4a94;
+  background: #eef2f8;
   font-style: normal;
   font-weight: 800;
 }
@@ -889,8 +889,8 @@
 /* Homepage engagement components */
 .agent-run { transition: border-color .35s ease, background .35s ease, transform .35s ease; }
 .agent-run.is-active {
-  border-color: rgba(124, 92, 255, .55);
-  background: rgba(124, 92, 255, .14);
+  border-color: rgba(28, 74, 148, .55);
+  background: rgba(28, 74, 148, .14);
   transform: translateX(4px);
 }
 .agent-run.is-active .run-status { animation: status-pulse 1.4s ease-in-out infinite; }
@@ -922,7 +922,7 @@
   display: block;
   margin-bottom: 6px;
   color: transparent;
-  background: linear-gradient(120deg, #5b45e0, #1fb6c9);
+  background: linear-gradient(120deg, #1c4a94, #1fb6c9);
   -webkit-background-clip: text;
   background-clip: text;
   font-size: 40px;
@@ -945,7 +945,7 @@
   cursor: pointer;
   transition: all .2s ease;
 }
-.goal-filter button:hover { border-color: #b9b0ff; }
+.goal-filter button:hover { border-color: #a9bbd8; }
 .goal-filter button[aria-pressed="true"] { border-color: #0b1020; color: #fff; background: #0b1020; }
 .suite-card[hidden] { display: none !important; }
 .suite-grid--visual .suite-card:last-child { grid-template-rows: 1fr auto auto auto 1fr; }
@@ -955,7 +955,7 @@
 .suite-grid--visual .suite-card:last-child .suite-link { grid-row: 4; }
 .suite-grid--visual .suite-card:last-child p { max-width: 520px; }
 .suite-link { transition: gap .2s ease, color .2s ease; }
-.suite-card:hover .suite-link { color: #4b33d6; }
+.suite-card:hover .suite-link { color: #1c4a94; }
 
 @media (max-width: 980px) {
   .agent-hero-inner,
@@ -1074,9 +1074,9 @@
 }
 .trust-mark svg { width: 24px; height: 24px; }
 .trust-mark.sec { color: #0f7a55; background: #e3f6ee; }
-.trust-mark.pay { color: #2f52d6; background: #e8eefc; }
+.trust-mark.pay { color: #1c4a94; background: #e8eefc; }
 .trust-mark.wa { color: #fff; background: #25d366; }
-.trust-mark.res { color: #7c3aed; background: #f1eafe; }
+.trust-mark.res { color: #1c4a94; background: #eef2f8; }
 .partner-strip-5 { grid-template-columns: auto repeat(5, minmax(0, 1fr)); gap: 24px; }
 .partner-link { color: inherit; text-decoration: none; }
 .partner-link:hover b, .partner-link:focus-visible b { color: var(--accent-deep, #1d4ed8); text-decoration: underline; text-underline-offset: 3px; }
@@ -1090,7 +1090,7 @@
 /* Homepage: Ayushman and ABDM entry points */
 .need-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:28px; }
 .need-card { display:block; padding:22px; border:1px solid rgba(15,23,42,.12); border-radius:16px; background:#fff; color:#0f172a; text-decoration:none; transition:border-color .2s; }
-.need-card:hover, .need-card:focus-visible { border-color:#2563eb; }
+.need-card:hover, .need-card:focus-visible { border-color:#1c4a94; }
 .need-card b { display:block; margin-bottom:8px; font-size:18px; }
 .need-card span { color:#475569; font-size:15px; line-height:1.55; }
 .need-lang { margin-top:20px; }

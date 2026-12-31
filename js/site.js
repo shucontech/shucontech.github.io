@@ -408,39 +408,9 @@
       cards.forEach(function (card) {
         var show = goal === 'all' || card.dataset.goal.split(' ').indexOf(goal) !== -1;
         card.hidden = !show;
-        if (show) card.classList.add('revealed');
       });
       window.trackShuconEvent('suite_filter_used', { goal: goal });
     });
-  }
-
-  /* Homepage: live operations console */
-  var consoleEl = document.querySelector('.ops-console');
-  var feed = consoleEl && consoleEl.querySelector('[data-feed]');
-  if (consoleEl && feed) {
-    var runs = consoleEl.querySelectorAll('.agent-run');
-    var events = [
-      ['R', '3 unbilled pharmacy items flagged', 'Billing desk'],
-      ['P', 'Admission enquiry called back in 40 sec', 'Patient access'],
-      ['I', 'Missing discharge summary attached to claim', 'TPA desk'],
-      ['O', 'OT charge exception escalated', 'Unit head'],
-      ['R', 'Discount outside policy held for approval', 'Finance'],
-      ['P', 'Follow-up booked after OPD visit', 'Front office'],
-      ['I', 'Pre-auth documents verified', 'Insurance team'],
-      ['O', 'Daily action brief sent', 'COO']
-    ];
-    var idx = 0;
-    var tick = function () {
-      var ev = events[idx % events.length];
-      runs.forEach(function (r) { r.classList.toggle('is-active', r.querySelector('.run-icon').textContent === ev[0]); });
-      feed.classList.remove('in');
-      void feed.offsetWidth;
-      feed.innerHTML = '<b>' + ev[1] + '</b><span>Routed to ' + ev[2] + '</span>';
-      feed.classList.add('in');
-      idx++;
-    };
-    tick();
-    if (!reduceMotion) setInterval(function () { if (!document.hidden) tick(); }, 2800);
   }
 
   /* Articles: table of contents, section tracking, heading links and sharing */
@@ -559,7 +529,7 @@
       hubCards.forEach(function (c) {
         var ok = (!activeCat || c.getAttribute('data-cat') === activeCat) && matches(c.getAttribute('data-text'));
         c.hidden = !ok;
-        if (ok) { shown++; c.classList.add('revealed'); }
+        if (ok) { shown++; }
       });
       hubGrid.classList.toggle('is-filtered', !!(activeCat || q));
       empty.hidden = shown !== 0;
@@ -598,9 +568,9 @@
       terms.forEach(function (t) {
         var ok = matches(t.getAttribute('data-text'));
         t.hidden = !ok;
-        if (ok) { shown++; t.classList.add('revealed'); }
+        if (ok) { shown++; }
       });
-      groups.forEach(function (g) { g.hidden = !!q && !g.querySelector('[data-term]:not([hidden])'); if (!g.hidden) g.querySelectorAll('[data-reveal]').forEach(function (el) { el.classList.add('revealed'); }); });
+      groups.forEach(function (g) { g.hidden = !!q && !g.querySelector('[data-term]:not([hidden])'); });
       if (glossCount) glossCount.textContent = q ? (shown ? shown + (shown === 1 ? ' term matches "' : ' terms match "') + glossSearch.value.trim() + '"' : 'No term matches "' + glossSearch.value.trim() + '". Try the abbreviation, such as TPA or ALOS.') : '';
       clearTimeout(glossTimer);
       glossTimer = setTimeout(function () { if (q) window.trackShuconEvent('glossary_search', { search_term: q }); }, 1200);
@@ -639,53 +609,20 @@
     calc();
   }
 
-  /* Count-up metrics */
-  var counters = document.querySelectorAll('[data-count]');
-  function runCount(el) {
-    var end = parseFloat(el.dataset.count);
-    if (reduceMotion || !end) { el.textContent = el.dataset.count; return; }
-    var start = null;
-    var step = function (ts) {
-      if (!start) start = ts;
-      var p = Math.min(1, (ts - start) / 1100);
-      el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
-      if (p < 1) window.requestAnimationFrame(step);
-    };
-    window.requestAnimationFrame(step);
-  }
-
-  /* Scroll reveal */
-  if ('IntersectionObserver' in window && !reduceMotion) {
-    var selector = '.section-intro, .section-head, .suite-card, .stakeholder-row, .stakeholder-demo .content-copy, .platform-band, .founder-panel, .resource-card, .landing-card, .process-item, .related-card, .post-card, .info-card, .step, .agent-faq details, .stat, .profile-facts > *, .contact-grid > *, .cta-band, .link-panel, .feat';
-    var targets = Array.prototype.filter.call(document.querySelectorAll(selector), function (el) {
-      return el.getBoundingClientRect().top > window.innerHeight * 0.92 && !el.closest('.demo-modal');
-    });
-    document.documentElement.classList.add('js-reveal');
-    var siblingIndex = new Map();
-    targets.forEach(function (el) {
-      var parent = el.parentNode;
-      var i = siblingIndex.get(parent) || 0;
-      siblingIndex.set(parent, i + 1);
-      el.style.setProperty('--reveal-delay', Math.min(i, 5) * 0.07 + 's');
-      el.setAttribute('data-reveal', '');
-    });
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('revealed');
-        io.unobserve(entry.target);
-      });
-    }, { rootMargin: '0px 0px -8% 0px' });
-    targets.forEach(function (el) { io.observe(el); });
-  }
-  if (counters.length && 'IntersectionObserver' in window) {
-    var cio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        runCount(entry.target);
-        cio.unobserve(entry.target);
-      });
-    }, { threshold: 0.6 });
-    counters.forEach(function (c) { cio.observe(c); });
-  }
+  /* Looping clips: play only while on screen, with a pause button. Never autoplay for reduced motion. */
+  document.querySelectorAll('video[data-loop]').forEach(function (v) {
+    var btn = v.parentNode.querySelector('.loop-btn');
+    var stopped = !!reduceMotion;
+    function label() { btn.textContent = v.paused ? 'Play' : 'Pause'; btn.setAttribute('aria-label', (v.paused ? 'Play' : 'Pause') + ' video'); }
+    function play() { var p = v.play(); if (p && p.catch) p.catch(label); }
+    v.addEventListener('play', label);
+    v.addEventListener('pause', label);
+    btn.addEventListener('click', function () { stopped = !v.paused; if (stopped) v.pause(); else play(); });
+    label();
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        if (!es[es.length - 1].isIntersecting) v.pause(); else if (!stopped) play();
+      }, { threshold: 0.35 }).observe(v);
+    }
+  });
 }());
