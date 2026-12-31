@@ -150,7 +150,7 @@
     $('outRevDay').textContent=money(rev/days);
     $('outWinYear').textContent=money(up*perDayObd*365)+' a year';
     $('outWinMonth').textContent=money(up*perDayObd*30)+' a month, with the same beds and occupancy';
-    if(e && !tracked && typeof gtag==='function'){ tracked=true; gtag('event','arpob_calculated',{arpob:Math.round(arpob)}); }
+    if(e && !tracked && typeof gtag==='function'){ tracked=true; gtag('event','arpob_calculated'); }
     var p=new URLSearchParams();ids.forEach(function(k){ if($(k).value!=='') p.set(k,$(k).value); });
     if(e) history.replaceState(null,'','?'+p.toString());
   }

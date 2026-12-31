@@ -163,7 +163,7 @@
       set('outFreed',num(freed,1)+' bed days freed');
       set('outFreedSub','about '+num(freed/perDay,1)+' beds of capacity each day of the period, if demand exists');
     }
-    if(e && !tracked && res!==null && isFinite(res) && typeof gtag==='function'){ tracked=true; gtag('event','bed_turnover_calculated',{bed_turnover:Math.round(res*100)/100}); }
+    if(e && !tracked && res!==null && isFinite(res) && typeof gtag==='function'){ tracked=true; gtag('event','bed_turnover_calculated'); }
     var p=new URLSearchParams();ids.forEach(function(k){ if($(k).value!=='') p.set(k,$(k).value); });
     if(e) history.replaceState(null,'','?'+p.toString());
   }

@@ -675,7 +675,7 @@ input:not([type="range"]):not([type="checkbox"]):not([type="radio"]), select, te
 .home-page .bleed .wrap::before { inset: 0; }
 
 .nav.agent-nav.over { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; border-bottom-color: rgba(255, 255, 255, .22); }
-.agent-nav.over .nav-logo img { content: url(../images/logo-header-278.webp); }
+.agent-nav.over .nav-logo img { content: url(../images/logo-header-dark-278.webp); }
 .agent-nav.over .nav-toggle span { background: #fff; }
 @media (min-width: 1081px) {
   .agent-nav.over .nav-links a, .agent-nav.over .nav-links a:hover, .agent-nav.over .nav-links a[aria-current="page"] { color: #fff; }
@@ -712,3 +712,22 @@ input:not([type="range"]):not([type="checkbox"]):not([type="radio"]), select, te
 .step-num { color: var(--muted-2) !important; }
 .up { color: #1a7346 !important; }
 .wa-fab, .wa-fab:hover { background: #0b7a4b; }
+
+/* Readability and reach */
+.wa-prompt-cta, .wa-prompt-cta:hover { background: #0b7a4b; border-radius: 4px; }
+.wa-fab.is-away { visibility: hidden; }
+:is(.bleed, .over, .scenes, .agent-contact, .footer, .page-section.dark, .cta-band) :is(a, button, summary):focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.over:has(.nav-links.open) :is(a, button):focus-visible, .form-card :is(a, button):focus-visible { outline-color: var(--accent); }
+.scene:focus-visible { outline-offset: -8px !important; }
+.proof-section { padding: 40px 0; }
+.proof-section .proof-band { margin: 0; }
+.need-lang { margin-top: 18px; }
+.need-lang + .need-lang { margin-top: 6px; }
+.agent-contact .cinfo p a { color: inherit; text-decoration: underline; }
+.footer-mail, .footer-bottom a { display: inline-block; padding: 6px 0; }
+.est-note, .est-note a, .demo-assure span, .demo-assure a, .founder-identity small, .auto-guides li a small, .post-tag, .post-meta span, .post-meta a,
+.prose .inline-tool .it-tag, .inline-tool .it-tag, .profile-fact small, .why-card span, .field .hint, .field label small, .result .stat small,
+.tool-card small, .resource-card small, .rail-card small { font-size: 13.5px !important; }
+@media (max-height: 520px) { .wa-fab-label { display: none; } }
+@media (max-width: 800px) { .scene { min-height: 320px; } }
+.wa-prompt-close { color: #3b4452; }

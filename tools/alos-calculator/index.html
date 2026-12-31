@@ -152,7 +152,7 @@
         set('outFreedSub',days>0?'about '+num(freed/days,1)+' beds of capacity over '+num(days,0)+' days, with the same discharges':'with the same number of discharges');
       }
     }
-    if(e && !tracked && res!==null && isFinite(res) && typeof gtag==='function'){ tracked=true; gtag('event','alos_calculated',{alos:Math.round(res*100)/100}); }
+    if(e && !tracked && res!==null && isFinite(res) && typeof gtag==='function'){ tracked=true; gtag('event','alos_calculated'); }
     var p=new URLSearchParams();ids.forEach(function(k){ if($(k).value!=='') p.set(k,$(k).value); });
     if(e) history.replaceState(null,'','?'+p.toString());
   }

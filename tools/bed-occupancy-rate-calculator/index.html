@@ -154,7 +154,7 @@
       else if(bor>=90){ b.textContent='High occupancy: about '+num(bor,0)+' of every 100 available bed days were used. Beds are productive, but sustained levels like this can delay emergency admissions, stretch nursing teams and leave little room for surges.'; }
       else { b.textContent='About '+num(bor,0)+' of every 100 available bed days were used by admitted patients. Read it alongside ALOS and bed turnover to see whether the gap is demand, discharge flow or staffing.'; }
     }
-    if(e && !tracked && res!==null && isFinite(res) && typeof gtag==='function'){ tracked=true; gtag('event','bor_calculated',{bor:Math.round(res*100)/100}); }
+    if(e && !tracked && res!==null && isFinite(res) && typeof gtag==='function'){ tracked=true; gtag('event','bor_calculated'); }
     var p=new URLSearchParams();ids.forEach(function(k){ if($(k).value!=='') p.set(k,$(k).value); });
     if(e) history.replaceState(null,'','?'+p.toString());
   }

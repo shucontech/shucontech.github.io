@@ -73,6 +73,12 @@
         toggle.setAttribute('aria-expanded', 'false');
       }
     });
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape' || !links.classList.contains('open')) return;
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    });
   }
   if (links) {
     var section = function (p) {
@@ -123,6 +129,11 @@
   waFab.innerHTML = waIcon + '<span class="wa-fab-label">Contact CEO on WhatsApp</span>';
   waFab.addEventListener('click', function () { window.trackShuconEvent('whatsapp_clicked', { source: 'fab', page_path: path }); });
   document.body.appendChild(waFab);
+  /* Step aside while the contact form is on screen, so it never covers a field */
+  var contactForm = document.getElementById('contact-form') || document.querySelector('form.calc-card');
+  if (contactForm && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { waFab.classList.toggle('is-away', es[es.length - 1].isIntersecting); }).observe(contactForm);
+  }
 
   /* A corner card, not a modal: it never covers what the visitor came to read, and it only
      appears once they have shown interest (time on page plus some scrolling). */
@@ -283,7 +294,7 @@
       request.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
       request.timeout = 15000;
       function fail() {
-        if (alertBox) alertBox.innerHTML = '<div class="error">We could not send your request. Please email <a href="mailto:saksham@shucontech.in">saksham@shucontech.in</a>.</div>';
+        if (alertBox) alertBox.innerHTML = '<div class="error">We could not send your request. Please <a href="' + WA_URL + '" target="_blank" rel="noopener">message us on WhatsApp</a> or email <a href="mailto:saksham@shucontech.in">saksham@shucontech.in</a>.</div>';
         submit.textContent = label;
         submit.disabled = false;
       }
@@ -611,7 +622,7 @@
 
   /* Looping clips: play only while on screen, with a pause button. Never autoplay for reduced motion. */
   document.querySelectorAll('video[data-loop]').forEach(function (v) {
-    var btn = v.parentNode.querySelector('.loop-btn');
+    var btn = v.closest('header').querySelector('.loop-btn');
     var saveData = navigator.connection && navigator.connection.saveData;
     var stopped = !!(reduceMotion || saveData);
     function load() {
@@ -624,6 +635,7 @@
     function play() { load(); var p = v.play(); if (p && p.catch) p.catch(label); }
     v.addEventListener('play', label);
     v.addEventListener('pause', label);
+    btn.hidden = false;
     btn.addEventListener('click', function () { stopped = !v.paused; if (stopped) v.pause(); else play(); });
     label();
     /* Wait for the page itself to finish loading before fetching video */

@@ -63,7 +63,6 @@
             <div class="bleed-media">
                 <picture><source media="(max-width: 800px)" srcset="images/photos/theatre-tall.webp"><img src="images/photos/theatre-wide.webp" alt="" width="1920" height="1200" fetchpriority="high"></picture>
                 <video data-loop data-src="images/photos/hero.mp4" data-src-tall="images/photos/hero-tall.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-                <button type="button" class="loop-btn">Play</button>
             </div>
             <div class="wrap agent-hero-inner">
                 <h1>ABDM-ready software for Ayushman hospitals.</h1>
@@ -72,8 +71,7 @@
                             <a class="btn btn-agent" data-event="whatsapp_clicked" href="https://wa.me/918755504999?text=Hi%20Saksham%2C%20please%20check%20if%20our%20hospital%20is%20ready%20for%20the%20ABDM%20and%20Ayushman%20requirements." target="_blank" rel="noopener">Check my hospital on WhatsApp</a>
                             <a class="btn btn-ghost" href="abdm-compliant-hms/">See the ABDM software</a>
                         </div>
-            </div>
-        </header>
+            </div><button type="button" class="loop-btn" hidden>Play</button></header>
 
         <section class="stat-band" aria-label="Platform at a glance">
             <div class="wrap stat-grid">
@@ -95,16 +93,23 @@
             </div>
         </section>
 
+        <section class="proof-section" aria-label="A past result"><div class="wrap"><a class="proof-band" href="case-study/hospital-pharmacy-revenue-leakage/" data-event="case_study_clicked">
+                    <span class="proof-num">&#8377;15 Lakh+</span>
+                    <span><b>Pharmacy leakage found at one hospital</b>By connecting prescription, dispense, stock and billing records. A past result, not a guarantee.</span>
+                    <em>Read the case study &rarr;</em>
+                </a></div></section>
+
         <section class="agent-section tint" id="ayushman">
             <div class="wrap">
                 <span class="eyebrow">Ayushman and ABDM</span>
                 <h2 class="section-title">What does your hospital need?</h2>
                 <div class="need-grid">
-                    <a class="need-card" href="ayushman-abdm-madhya-pradesh/"><b>Madhya Pradesh</b><span>HMIS reported due 31 December 2026, NHCX by 31 March 2027.</span></a>
+                    <a class="need-card" href="ayushman-abdm-madhya-pradesh/"><b>Madhya Pradesh</b><span>Reported dates: HMIS by 31 December 2026, NHCX by 31 March 2027.</span></a>
                     <a class="need-card" href="ayushman-abdm-uttarakhand/"><b>Uttarakhand</b><span>Scheme payments reportedly tied to ABDM since 1 September 2026.</span></a>
                     <a class="need-card" href="add-abdm-to-existing-software/"><b>We already have software</b><span>Three ways to add ABDM, and when to replace.</span></a>
                     <a class="need-card" href="nhcx-for-hospitals/"><b>What is NHCX?</b><span>What changes for claims, and what to ask vendors.</span></a>
                 </div>
+                <p class="need-lang"><a href="ayushman-abdm-by-state/">Find your state: all 28 states and 8 union territories</a></p>
                 <p class="need-lang">हिंदी: <a href="hi/ayushman-abdm-madhya-pradesh/" hreflang="hi">मध्य प्रदेश</a> &middot; <a href="hi/ayushman-abdm-uttarakhand/" hreflang="hi">उत्तराखंड</a></p>
             </div>
         </section>
@@ -251,11 +256,6 @@
                         <p class="est-note">Illustrative, using the 1&ndash;5% industry range. See the <a href="blog/hospital-revenue-leakage-guide.html">leakage guide</a> or <a href="tools/arpob-calculator/">ARPOB calculator</a>.</p>
                     </div>
                 </div>
-                <a class="proof-band" href="case-study/hospital-pharmacy-revenue-leakage/" data-event="case_study_clicked">
-                    <span class="proof-num">&#8377;15 Lakh+</span>
-                    <span><b>Pharmacy leakage found at one hospital</b>By connecting prescription, dispense, stock and billing records. A past result, not a guarantee.</span>
-                    <em>Read the case study &rarr;</em>
-                </a>
             </div>
         </section>
 
@@ -313,7 +313,7 @@
             <div class="wrap agent-faq">
                 <div class="section-head">
                     <span class="eyebrow">Frequently asked questions</span>
-                    <h2 class="section-title">Deploying AI agents in healthcare operations</h2>
+                    <h2 class="section-title">Common questions</h2>
                 </div>
                 <details><summary>What is a healthcare AI agent?</summary><p>A healthcare AI agent is software that understands a hospital task, uses data and tools, takes defined actions and escalates to a human when required. Shucon MedAI agents do this for revenue leakage, insurance claims, patient calls and operational follow-up. For types, use cases and examples, read our guide to <a href="blog/ai-agents-in-healthcare.html">AI agents in healthcare</a>.</p></details>
                 <details><summary>What healthcare operations can Shucon MedAI agents automate?</summary><p>Shucon supports revenue integrity, stakeholder action queues, patient communication, insurance claims, diagnostics workflows, clinical documentation and custom operational use cases.</p></details>
@@ -340,14 +340,14 @@
                             <div><h3>Email</h3><a href="mailto:saksham@shucontech.in">saksham@shucontech.in</a></div>
                         </div>
                         <div class="cinfo">
-                            <div><h3>Deployment</h3><p>India, UAE and beyond</p></div>
+                            <div><h3>Deployment</h3><p>India, <a href="uae-hospital-ai/">UAE</a> and beyond</p></div>
                         </div>
                         <div class="cinfo">
                             <div><h3>Infrastructure</h3><p>Cloud or on-premise</p></div>
                         </div>
                     </div>
                     <div class="form-card contact-card">
-                        <h3>Book an agent discovery call</h3>
+                        <h3>Request a call</h3>
                         <p class="fsub">30 minutes on the workflow you want to automate.</p>
                         <div id="form-alert" aria-live="polite"></div>
                         <form id="contact-form" data-lead-form action="javascript:void(0);">
