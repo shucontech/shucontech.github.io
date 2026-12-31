@@ -31,6 +31,20 @@ rows still need writing, and `brief - needs fact-check` topics cover regulations
 NABH, GST, DPDP, etc.) that must be checked against the current official source before publishing.
 Rows marked `covered by …` are already answered by a live page or another post and should not be written.
 
+## What earns a slot
+
+One new post a month, at most. Google treats many pages made to match search variations as
+[scaled content abuse](https://developers.google.com/search/docs/essentials/spam-policies), and its
+AI answers favour first-hand content. A topic goes in `calendar.csv` only if all three are true:
+
+1. We can add something others cannot: our own anonymised hospital data, a real screen or a real case.
+   The `needs_from_us` column says what. If that material does not arrive, move the date or drop the post.
+   Do not publish a general explainer instead.
+2. No live page or post already answers it. If one does, improve that page and set `modified`.
+3. A hospital that might buy would ask it.
+
+Get the hospital's permission before using its figures, and never include patient details.
+
 ## Post format
 
 ```html
@@ -97,6 +111,6 @@ A post with `"pillar": true` is the hub for its category. The pipeline then, on 
   puts the pillar first in their "Keep reading" cards, and sets `isPartOf` in their article schema;
 - adds a "More in this guide" list of all live posts in the category to the pillar (plus `hasPart` schema).
 
-Only one pillar per category (`--check` enforces it). To strengthen a pillar, publish more posts in its
-category that each answer one narrower question and link to it early with
+Only one pillar per category (`--check` enforces it). To strengthen a pillar, improve the posts already in its
+category and make sure each links to it early with
 `<a href="post:pillar-slug">natural anchor</a>`; when the pillar itself is updated, set `modified`.
