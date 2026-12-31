@@ -108,7 +108,7 @@
     [/nhcx/, 'Hi Saksham, I would like to understand NHCX and what our hospital should do now.', 'Questions about NHCX? Message me and I&rsquo;ll explain what applies to your hospital.'],
     [/revenue-leakage|billing|pharmacy/, 'Hi Saksham, I would like to find out where our hospital is losing revenue.', 'Want to know where your hospital may be losing revenue? Message me.'],
     [/insurance-claims/, 'Hi Saksham, I would like to discuss insurance and Ayushman claims for our hospital.', 'Trouble with claims? Message me and I&rsquo;ll help you find where to start.'],
-    [/^\/(index\.html)?$|abdm/, 'Hi Saksham, please check if our hospital is ready for the ABDM and Ayushman requirements.', 'Not sure what your hospital needs for ABDM and Ayushman? Message me and I&rsquo;ll check.']
+    [/^\/(index\.html)?$|abdm|pmjay/, 'Hi Saksham, please check if our hospital is ready for the ABDM and Ayushman requirements.', 'Not sure what your hospital needs for ABDM and Ayushman? Message me and I&rsquo;ll check.']
   ];
   var waTopic = WA_TOPICS.filter(function (t) { return t[0].test(path); })[0] ||
     [null, 'Hi Saksham, I found Shucon MedAI and would like to discuss software for our hospital.', 'Looking at software for your hospital? Message me and I&rsquo;ll help you find the right place to start.'];
@@ -200,7 +200,7 @@
   /* Lead forms */
   var CHIPS = ['ABDM / Ayushman', 'Revenue leakage', 'Insurance claims', 'Patient calls', 'Stakeholder actions', 'HMS platform', 'Diagnostics', 'Custom agent'];
   var PAGE_INTEREST = [
-    [/abdm|nhcx/, 'ABDM / Ayushman'],
+    [/abdm|nhcx|pmjay/, 'ABDM / Ayushman'],
     [/revenue-leakage|billing-leakage|pharmacy|case-study|hospital-ai|operations-ai/, 'Revenue leakage'],
     [/insurance-claims/, 'Insurance claims'],
     [/patient-engagement/, 'Patient calls'],

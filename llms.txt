@@ -27,6 +27,8 @@
 - [Ayushman hospitals in Uttarakhand](https://shuconmedai.com/ayushman-abdm-uttarakhand/): reported ABDM requirements and a self-check. [Hindi](https://shuconmedai.com/hi/ayushman-abdm-uttarakhand/).
 - [Add ABDM to existing hospital software](https://shuconmedai.com/add-abdm-to-existing-software/): three routes and the questions to ask.
 - [NHCX for hospitals](https://shuconmedai.com/nhcx-for-hospitals/): what NHCX is, vendor questions and Shucon's current status (in testing, not live).
+- [ABDM and Ayushman rules by state](https://shuconmedai.com/ayushman-abdm-by-state/): one page for each of the 28 states and 8 union territories, with the scheme, the agency that runs it and any reported state instruction on ABDM.
+- [PM-JAY hospital empanelment](https://shuconmedai.com/pmjay-hospital-empanelment/): application steps on HEM 2.0, who approves, minimum criteria and the ABDM software rule for new applicants.
 - [ABDM milestones M1, M2 and M3 explained](https://shuconmedai.com/abdm-milestones/): ABHA, HIP, HIU, consent manager, WASA and how software becomes ABDM certified.
 - [What is HMIS? Full form and modules](https://shuconmedai.com/hmis/): Hospital Management Information System explained, HMIS for clinics, HMIS and LIMS.
 - [What is PACS? Full form in radiology](https://shuconmedai.com/pacs/): Picture Archiving and Communication System explained, PACS vs RIS, DICOM, choosing a PACS, and Shucon's PACS with integrated RIS, LIS and billing.
